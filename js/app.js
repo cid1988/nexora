@@ -118,7 +118,7 @@ SK.addToCart = function (product, qty = 1) {
   if (existing) existing.qty += qty;
   else cart.push({ id: product.id, name: product.name, price: product.price, image: SK.getProductImages(product)[0], qty });
   SK.saveCart(cart);
-  SK.toast(`${product.name} added to cart`, 'success');
+  SK.toast(`${product.name} añadido al carrito`, 'success');
 };
 
 SK.removeFromCart = function (id) {
@@ -158,9 +158,9 @@ SK.price = function (amount) {
 };
 
 SK.stockLabel = function (s) {
-  if (s === 'out_of_stock') return { label: 'Out of Stock', cls: 'stock-out' };
-  if (s === 'limited') return { label: 'Limited Stock', cls: 'stock-limited' };
-  return { label: 'In Stock', cls: 'stock-in' };
+  if (s === 'out_of_stock') return { label: 'Sin Stock', cls: 'stock-out' };
+  if (s === 'limited') return { label: 'Stock Limitado', cls: 'stock-limited' };
+  return { label: 'En Stock', cls: 'stock-in' };
 };
 
 // ── CONTACT ─────────────────────────────────────────────────
@@ -228,7 +228,7 @@ SK.buildOrderMessage = function () {
   const lines = cart.map(i => `• ${i.name} x${i.qty} = ${SK.price(i.price * i.qty)}`).join('\n');
   const total = SK.cartTotal();
   const orderId = SK._getOrderId();
-  return `${base}\n\n*Order #${orderId}*\n${lines}\n\n*Total: ${SK.price(total)}*\n*Payment: Cash on Delivery*`;
+  return `${base}\n\n*Order #${orderId}*\n${lines}\n\n*Total: ${SK.price(total)}*\n*Pago: Contra entrega*`;
 };
 
 SK._getOrderId = function () {
