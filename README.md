@@ -128,7 +128,7 @@ The same pattern applies to `assets/site/about.jpg` for the About page, and to `
 
 ### `store`
 ```json
-"store": { "name": "My Store", "tagline": "...", "currency": "USD", "currencySymbol": "$" }
+"store": { "name": "Noovik Store", "tagline": "...", "currency": "USD", "currencySymbol": "$" }
 ```
 
 ### `design` — AI-changeable visual tokens (Template 1 only; templates 2-7 have their own fixed look)

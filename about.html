@@ -30,7 +30,7 @@
 
   <div class="about-hero">
     <div class="label">Our Story</div>
-    <h1 id="aboutTitle">About <span data-store-name>My Store</span></h1>
+    <h1 id="aboutTitle">About <span data-store-name>Noovik Store</span></h1>
     <p id="aboutStory">We started this store because we believe in doing a few things really well, instead of everything halfway. Every product here is something we'd genuinely use ourselves — chosen carefully, never rushed.</p>
   </div>
 
@@ -59,7 +59,7 @@
   </div>
 
   <footer style="border-top:1px solid var(--border);padding:28px 24px;text-align:center;color:var(--text3);font-size:13px">
-    &copy; <span id="yr"></span> <span data-store-name>My Store</span> &middot; <a href="./privacy.html" style="color:var(--primary)">Privacy</a> &middot; <a href="./terms.html" style="color:var(--primary)">Terms</a> &middot; <a href="./services.html" style="color:var(--primary)">Services</a>
+    &copy; <span id="yr"></span> <span data-store-name>Noovik Store</span> &middot; <a href="./privacy.html" style="color:var(--primary)">Privacy</a> &middot; <a href="./terms.html" style="color:var(--primary)">Terms</a> &middot; <a href="./services.html" style="color:var(--primary)">Services</a>
   </footer>
 
   <script src="./js/app.js"></script>
@@ -73,7 +73,7 @@
       if (about.story) document.getElementById('aboutStory').textContent = about.story;
       if (about.mission) document.getElementById('aboutMission').textContent = about.mission;
       if (biz.returnsWindowDays) document.getElementById('aboutReturns').textContent = `Returns accepted within ${biz.returnsWindowDays} days — reach out and we'll sort it out.`;
-      document.title = `About — ${SK.config.store?.name || 'My Store'}`;
+      document.title = `About — ${SK.config.store?.name || 'Noovik Store'}`;
       SK.reveal();
     }
     main();

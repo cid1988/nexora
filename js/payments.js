@@ -113,7 +113,7 @@ SK.buildOrderObject = function (method) {
     total: SK.cartTotal(),
     currency: store.currency || 'USD',
     currencySymbol: store.currencySymbol || '$',
-    storeName: store.name || 'My Store',
+    storeName: store.name || 'Noovik Store',
   };
 };
 
@@ -217,7 +217,7 @@ SK.placeOrder = async function (homeFile, btnEl) {
         key: rp.keyId,
         amount: Math.round(order.total * 100),
         currency: store.currency || 'USD',
-        name: store.name || 'My Store',
+        name: store.name || 'Noovik Store',
         description: 'Order #' + order.id,
         prefill: { name: shipping.name, email: shipping.email, contact: shipping.phone },
         handler: async function () {

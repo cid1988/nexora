@@ -262,9 +262,9 @@
     <div class="step-label">Step 9 of 9</div>
     <div class="step-title">Hero &amp; Features</div>
     <div class="step-desc">Customize the homepage hero and toggle features on/off. Applies to the Default template — the other 6 templates have their own hero text baked in but read the same product/contact data.</div>
-    <div class="frow"><label>Hero Headline</label><input class="fi" id="s5h" placeholder="Welcome to My Store" /></div>
-    <div class="frow"><label>Hero Subheadline</label><input class="fi" id="s5sub" placeholder="Discover amazing products at unbeatable prices." /></div>
-    <div class="frow"><label>Hero Button Text</label><input class="fi" id="s5cta" value="Shop Now" /></div>
+    <div class="frow"><label>Hero Headline</label><input class="fi" id="s5h" placeholder="Bienvenido a Noovik Store" /></div>
+    <div class="frow"><label>Hero Subheadline</label><input class="fi" id="s5sub" placeholder="Descubre productos increíbles a precios inigualables." /></div>
+    <div class="frow"><label>Hero Button Text</label><input class="fi" id="s5cta" value="Comprar Ahora" /></div>
     <div style="margin-top:18px">
       <div class="toggle-row"><div><div class="toggle-label">Cart + Checkout</div><div class="toggle-sub">Full cart → checkout flow</div></div><label class="toggle"><input type="checkbox" id="f-cart" checked><div class="ttrack"></div></label></div>
       <div class="toggle-row"><div><div class="toggle-label">Search Bar</div></div><label class="toggle"><input type="checkbox" id="f-search" checked><div class="ttrack"></div></label></div>
@@ -387,10 +387,10 @@
     const chosenTpl = TEMPLATES.find(t => t.id === selectedTpl);
 
     generated = {
-      store:{ name:v('s1name')||'My Store', tagline:v('s1tag'), logo:'', favicon:'', currency:v('s1cur')||'USD', currencySymbol:v('s1sym')||'$', template:`${chosenTpl.id} - ${chosenTpl.name}` },
+      store:{ name:v('s1name')||'Noovik Store', tagline:v('s1tag'), logo:'', favicon:'', currency:v('s1cur')||'USD', currencySymbol:v('s1sym')||'$', template:`${chosenTpl.id} - ${chosenTpl.name}` },
       design:{ theme:document.getElementById('s2theme').value, primaryColor:v('s2color')||'#6366f1', accentColor:v('s2acc')||'#f59e0b', successColor:v('s2success')||'#22c55e', dangerColor:v('s2danger')||'#ef4444', bgColor:'', cardColor:'', headingFont:v('s2hf')||'Syne', bodyFont:v('s2bf')||'DM Sans', borderRadius:'16', buttonStyle:document.getElementById('s2btn').value, heroStyle:'gradient', cardHoverEffect:'lift', productColumns:4 },
       announcement:{ enabled:false, text:'Free shipping on all orders above $50!', bgColor:'#f59e0b', textColor:'#000000' },
-      hero:{ enabled:true, headline:v('s5h')||'Welcome to My Store', subheadline:v('s5sub'), ctaText:v('s5cta')||'Shop Now', ctaUrl:'#products', backgroundImage:'' },
+      hero:{ enabled:true, headline:v('s5h')||'Bienvenido a Noovik Store', subheadline:v('s5sub'), ctaText:v('s5cta')||'Shop Now', ctaUrl:'#products', backgroundImage:'' },
       contact:{ channels, primaryChannel:v('cprim')||'whatsapp', checkoutChannels:checkoutChs.slice(0,4), orderMessage:v('cmsg')||'Hi! I want to place an order.', floatingButton:chk('f-float'), floatingChannel:v('cprim')||'whatsapp' },
       checkout:{ paymentMethod:'cod', deliveryNote:'Our team will contact you to confirm your delivery address and timing.', showOrderId:true, thankYouMessage:'Thank you for your order! We will be in touch shortly.', requirePhone: document.getElementById('ckReqPhone').value==='true', requireEmail: document.getElementById('ckReqEmail').value==='true', defaultCountry:'' },
       payments:{
@@ -404,7 +404,7 @@
       features:{ search:chk('f-search'), categories:chk('f-cats'), cart:chk('f-cart'), relatedProducts:chk('f-related'), productSpecs:chk('f-specs'), stockBadge:true, floatingContact:chk('f-float'), recentlyViewed:true },
       api:{ githubRepo:v('s4repo')||'username/my-store', githubBranch:'main' },
       admin:{ adminHash: encodePassword(v('s4pw')||'admin123') },
-      footer:{ tagline:v('s1name')||'My Store', showPoweredBy:true },
+      footer:{ tagline:v('s1name')||'Noovik Store', showPoweredBy:true },
       about:{ story:v('s6story'), mission:v('s6mission') },
       business:{ legalName:v('s7legalname'), address:v('s7address'), supportEmail:v('s7email'), supportPhone:v('s7phone'), returnsWindowDays:v('s7returns')||'30', shippingNote:v('s7shipping')||'Orders are usually processed within 1-2 business days.' },
       legal:{ privacyNotes:v('s7privacy'), termsNotes:v('s7terms'), returnsNotes:v('s7returnsnotes') }

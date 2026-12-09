@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Product — My Store</title>
+  <title>Product — Noovik Store</title>
   <style>html.sk-loading body{opacity:0}body{opacity:1;transition:opacity .25s ease}</style>
   <script>setTimeout(function(){document.documentElement.classList.remove("sk-loading");},1800);</script>
   <link id="gfonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" />
@@ -167,7 +167,7 @@
     const ft = SK.config.footer || {};
     document.getElementById('footerTagline').textContent = ft.tagline || '';
     document.getElementById('poweredBy').style.display = ft.showPoweredBy === false ? 'none' : '';
-    document.title = `${currentProduct.name} — ${SK.config.store?.name || 'My Store'}`;
+    document.title = `${currentProduct.name} — ${SK.config.store?.name || 'Noovik Store'}`;
     SK.reveal();
   }
 

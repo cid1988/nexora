@@ -159,7 +159,7 @@
   <header>
     <div class="header-logo"><svg viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;display:inline;vertical-align:-3px"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg> Admin</div>
     <div class="header-right">
-      <span class="store-badge" id="storeBadge">My Store</span>
+      <span class="store-badge" id="storeBadge">Noovik Store</span>
       <a class="view-store-btn" href="./index.html" target="_blank">View Store <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:12px;height:12px;display:inline;vertical-align:-1px"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
       <button class="logout-btn" onclick="logout()">Logout</button>
     </div>
@@ -375,7 +375,7 @@
 
   // ── LOAD ────────────────────────────────────────────────────────────
   async function loadAll() {
-    document.getElementById('storeBadge').textContent = CONFIG?.store?.name || 'My Store';
+    document.getElementById('storeBadge').textContent = CONFIG?.store?.name || 'Noovik Store';
     const api = CONFIG?.api || {};
     if (api.githubRepo) document.getElementById('configLink').href = `https://github.com/${api.githubRepo}/blob/main/config.json`;
     await loadProducts();

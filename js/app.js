@@ -13,7 +13,7 @@ SK.loadConfig = async function () {
     const r = await fetch('./config.json?' + Date.now());
     SK.config = await r.json();
   } catch (e) {
-    SK.config = { store: { name: 'My Store', currencySymbol: '$' }, design: {}, contact: { channels: {}, checkoutChannels: [] }, features: {}, api: {}, checkout: {}, footer: {} };
+    SK.config = { store: { name: 'Noovik Store', currencySymbol: '$' }, design: {}, contact: { channels: {}, checkoutChannels: [] }, features: {}, api: {}, checkout: {}, footer: {} };
   }
   SK.applyDesign();
   return SK.config;
@@ -68,14 +68,14 @@ SK.applyDesign = function () {
   }
   // Store name
   const nameEls = document.querySelectorAll('[data-store-name]');
-  nameEls.forEach(el => { el.textContent = SK.config.store?.name || 'My Store'; });
+  nameEls.forEach(el => { el.textContent = SK.config.store?.name || 'Noovik Store'; });
   // Logo
   SK._applyLogo();
   // Favicon
   const fav = SK.config.store?.favicon;
   if (fav) { let l = document.querySelector("link[rel='icon']") || document.createElement('link'); l.rel = 'icon'; l.href = fav; document.head.appendChild(l); }
   // Page title
-  if (!document.title.includes('—')) document.title = SK.config.store?.name || 'My Store';
+  if (!document.title.includes('—')) document.title = SK.config.store?.name || 'Noovik Store';
 };
 
 SK._applyLogo = function () {
@@ -83,9 +83,9 @@ SK._applyLogo = function () {
   if (!el) return;
   const s = SK.config.store || {};
   if (s.logo) {
-    el.innerHTML = `<img src="${s.logo}" alt="${s.name}" style="height:32px;border-radius:6px;vertical-align:middle;margin-right:8px"><span data-store-name>${s.name || 'My Store'}</span>`;
+    el.innerHTML = `<img src="${s.logo}" alt="${s.name}" style="height:32px;border-radius:6px;vertical-align:middle;margin-right:8px"><span data-store-name>${s.name || 'Noovik Store'}</span>`;
   } else {
-    el.innerHTML = `<span data-store-name>${s.name || 'My Store'}</span>`;
+    el.innerHTML = `<span data-store-name>${s.name || 'Noovik Store'}</span>`;
   }
 };
 
@@ -270,7 +270,7 @@ SK.renderNav = function (activePage = 'home') {
   const f = SK.config.features || {};
   const cartCount = SK.cartCount();
   nav.innerHTML = `
-    <a href="./index.html" class="nav-logo" id="navLogoWrap" data-store-name>${SK.config.store?.name || 'My Store'}</a>
+    <a href="./index.html" class="nav-logo" id="navLogoWrap" data-store-name>${SK.config.store?.name || 'Noovik Store'}</a>
     <div class="nav-right">
       ${f.search ? `<div class="search-wrap"><svg class="search-icon" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><input type="text" id="navSearch" placeholder="Search…" autocomplete="off" /></div>` : ''}
       ${f.cart !== false ? `<a href="./cart.html" class="cart-btn" title="Cart"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span data-cart-count style="display:${cartCount>0?'flex':'none'}">${cartCount}</span></a>` : ''}

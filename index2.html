@@ -175,7 +175,7 @@
 <script src="./js/app.js"></script>
 <script>
   let allProducts = [];
-  let activeCat = 'All';
+  let activeCat = 'Todos';
 
   function cardHTML(p){
     const imgs = SK.getProductImages(p);
@@ -225,7 +225,7 @@
   }
 
   function renderCats(){
-    const cats = ['All', ...new Set(allProducts.map(p => p.category).filter(Boolean))];
+    const cats = ['Todos', ...new Set(allProducts.map(p => p.category).filter(Boolean))];
     document.getElementById('vlxCats').innerHTML = cats.map(c =>
       `<button class="vlx-cat ${c===activeCat?'active':''}" onclick="setCat('${c.replace(/'/g,"\\'")}')">${c}</button>`
     ).join('');
@@ -234,7 +234,7 @@
 
   function renderGrid(){
     const grid = document.getElementById('vlxGrid');
-    const list = activeCat === 'All' ? allProducts : allProducts.filter(p => p.category === activeCat);
+    const list = activeCat === 'Todos' ? allProducts : allProducts.filter(p => p.category === activeCat);
     grid.innerHTML = list.length ? list.map(cardHTML).join('') :
       `<div style="padding:60px 20px;text-align:center;color:var(--vlx-mute);grid-column:1/-1">
         No hay productos disponibles. Agrega algunos desde <a href="./admin.html" style="text-decoration:underline">/admin.html</a>.
