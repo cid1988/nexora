@@ -1,5 +1,22 @@
 [
   {
+    "id": "p_1796836152418",
+    "name": "Google pixel 11",
+    "images": [
+      "https://i.ibb.co/XkrN159y/google-pixel-11.webp"
+    ],
+    "image": "https://i.ibb.co/XkrN159y/google-pixel-11.webp",
+    "price": 1015,
+    "oldPrice": 1009,
+    "category": "Celulares",
+    "badge": "Nuevo",
+    "stock": "in_stock",
+    "description": "Conoce el Google Pixel 11, un smartphone que combina un diseño icónico con la última evolución de la cámara Pixel. La inteligencia Gemini te ayuda a manejar detalles para que siempre estés presente. Cuenta con la barra de cámara más delgada de su clase, un respaldo satinado suave y protección ultradurable contra agua y polvo IP68, diseñado para durar años. Con una batería de más de 30 horas y carga inalámbrica mejorada, tu Google Pixel 11 puede cargar un 25% más rápido que antes. Además, ofrece hasta 55% de carga en aproximadamente 30 minutos con carga rápida por cable. La cámara Google Pixel evoluciona con un super zoom de 30x y Night Sight para fotos, retratos y panoramas nítidos en condiciones de poca luz. Compatible con dispositivos Android, Bluetooth, Fitbit, Google Pixel Buds, Google Pixel Smart Watch y Google Pixel Tag. Dimensiones: 6.01 x 2.83 x 0.33 pulgadas; Peso: 7.2 onzas.",
+    "specs": {},
+    "featured": false,
+    "createdAt": "2026-12-09T17:09:12.418Z"
+  },
+  {
     "id": "p_1796829554168",
     "name": "asdasd",
     "images": [
