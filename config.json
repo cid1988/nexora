@@ -111,9 +111,9 @@
     "recentlyViewed": true
   },
   "api": {
-    "imgbbKey": "YOUR_IMGBB_KEY_HERE",
-    "githubToken": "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",
-    "githubRepo": "username/my-store",
+    "imgbbKey": "",
+    "githubToken": "",
+    "githubRepo": "cid1988/nexora",
     "githubBranch": "main"
   },
   "admin": {
