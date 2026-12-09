@@ -47,7 +47,7 @@
 
     <a href="./index.html" class="btn btn-primary cg-home-btn" id="cgHomeBtn">
       <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7"/><path d="M5 9v11a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9"/></svg>
-      Continue Shopping
+     Seguir Comprando
     </a>
   </div>
 
@@ -85,8 +85,8 @@
       const method = qs('method');
       const paid = qs('paid') === '1';
       const notes = {
-        cod: 'Pay with cash when your order arrives at your door.',
-        social: "We'll confirm your order details over chat shortly.",
+        cod: 'Paga en efectivo cuando tu pedido llegue a tu puerta.',
+        social: "Confirmaremos los detalles de tu pedido a través del chat en breve.",
         stripe: paid ? 'Payment received — thank you!' : 'Your card payment is being confirmed.',
         paypal: paid ? 'Payment received via PayPal — thank you!' : 'Your PayPal payment is being confirmed.',
         razorpay: paid ? 'Payment received — thank you!' : 'Your payment is being confirmed.',
