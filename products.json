@@ -1,0 +1,19 @@
+[
+  {
+    "id": "p_1796829554168",
+    "name": "asdasd",
+    "images": [
+      "https://i.ibb.co/VYqYtKvD/shopping-1.webp"
+    ],
+    "image": "https://i.ibb.co/VYqYtKvD/shopping-1.webp",
+    "price": 222,
+    "oldPrice": 19,
+    "category": "",
+    "badge": "",
+    "stock": "in_stock",
+    "description": "",
+    "specs": {},
+    "featured": false,
+    "createdAt": "2026-12-09T15:19:14.168Z"
+  }
+]
