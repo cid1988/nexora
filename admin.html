@@ -176,9 +176,9 @@
 
     <!-- TABS -->
     <div class="tabs">
-      <button class="tab active" onclick="switchTab('add')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:13px;height:13px;display:inline;vertical-align:-2px"><path d="M12 5v14M5 12h14"/></svg> Add Product</button>
-      <button class="tab" onclick="switchTab('products')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;display:inline;vertical-align:-2px"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg> Products</button>
-      <button class="tab" onclick="switchTab('orders')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;display:inline;vertical-align:-2px"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg> Orders <span id="ordersBadge" style="display:none;background:var(--danger);color:#fff;font-size:10px;font-weight:700;border-radius:50px;padding:1px 6px;margin-left:2px"></span></button>
+      <button class="tab active" onclick="switchTab('add')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:13px;height:13px;display:inline;vertical-align:-2px"><path d="M12 5v14M5 12h14"/></svg> Agregar Pedido</button>
+      <button class="tab" onclick="switchTab('products')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;display:inline;vertical-align:-2px"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg> Productos</button>
+      <button class="tab" onclick="switchTab('orders')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;display:inline;vertical-align:-2px"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg> Pedidos <span id="ordersBadge" style="display:none;background:var(--danger);color:#fff;font-size:10px;font-weight:700;border-radius:50px;padding:1px 6px;margin-left:2px"></span></button>
       <button class="tab" onclick="switchTab('settings')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;display:inline;vertical-align:-2px"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.6 1z"/></svg> Settings</button>
     </div>
 
@@ -226,7 +226,7 @@
         </div>
         <button class="submit-btn" id="addBtn" onclick="saveProduct()">
           <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-          <span id="addBtnLabel">Add Product</span>
+          <span id="addBtnLabel">Agregar Pedido</span>
         </button>
         <button class="submit-btn" id="cancelEditBtn" onclick="cancelEdit()" style="display:none;background:var(--bg3);color:var(--text2);box-shadow:none;margin-left:10px">
           Cancel Edit
@@ -534,8 +534,8 @@
     document.getElementById('imgPreviewRow').innerHTML = '';
     document.getElementById('imageFiles').value = '';
 
-    document.getElementById('formTitle').textContent = 'Edit Product';
-    document.getElementById('addBtnLabel').textContent = 'Update Product';
+    document.getElementById('formTitle').textContent = 'Editar Producto';
+    document.getElementById('addBtnLabel').textContent = 'Actualizar Producto';
     document.getElementById('cancelEditBtn').style.display = '';
     switchTab('add');
     window.scrollTo({top:0,behavior:'smooth'});
@@ -544,8 +544,8 @@
   function cancelEdit() {
     editingId = null;
     clearForm();
-    document.getElementById('formTitle').textContent = 'Add New Product';
-    document.getElementById('addBtnLabel').textContent = 'Add Product';
+    document.getElementById('formTitle').textContent = 'Agregar Nuevo Producto';
+    document.getElementById('addBtnLabel').textContent = 'Agregar Producto';
     document.getElementById('cancelEditBtn').style.display = 'none';
   }
 
@@ -557,7 +557,7 @@
 
     const btn = document.getElementById('addBtn');
     const isEdit = !!editingId;
-    btn.disabled = true; btn.textContent = isEdit ? 'Updating…' : 'Saving…';
+    btn.disabled = true; btn.textContent = isEdit ? 'Actualizando…' : 'Guardando…';
     try {
       // Get image URLs
       let images = await uploadAllImages();
@@ -585,7 +585,7 @@
       let backupIdx = -1, backupProduct = null;
       if (isEdit) {
         backupIdx = PRODUCTS.findIndex(p => p.id === editingId);
-        if (backupIdx === -1) throw new Error('Product no longer exists');
+        if (backupIdx === -1) throw new Error('El producto ya no existe');
         backupProduct = { ...PRODUCTS[backupIdx] };
         PRODUCTS[backupIdx] = { ...backupProduct, ...fields };
       } else {
@@ -608,7 +608,7 @@
     }
     btn.disabled = false;
     btn.textContent = '';
-    btn.innerHTML = `<svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg> <span id="addBtnLabel">${editingId ? 'Update Product' : 'Add Product'}</span>`;
+    btn.innerHTML = `<svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg> <span id="addBtnLabel">${editingId ? 'Actualizar Producto' : 'Agregar Producto'}</span>`;
   }
 
   function clearForm() {
@@ -622,7 +622,7 @@
 
   // ── DELETE ────────────────────────────────────────────────────────────
   async function deleteProduct(id) {
-    if (!confirm('Delete this product?')) return;
+    if (!confirm('Eliminar este producto?')) return;
     const idx = PRODUCTS.findIndex(p => p.id === id);
     if (idx === -1) return;
     const removed = PRODUCTS.splice(idx, 1);
@@ -640,7 +640,7 @@
     if (!confirm('Delete ALL products? This cannot be undone.')) return;
     const backup = [...PRODUCTS];
     PRODUCTS = [];
-    try { await saveProducts(); renderTable(); renderStats(); toast('All products cleared', 'success'); }
+    try { await saveProducts(); renderTable(); renderStats(); toast('Todos los productos han sido despachados', 'success'); }
     catch(e) { PRODUCTS = backup; toast('Failed', 'error'); }
   }
 
