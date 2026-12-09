@@ -94,10 +94,7 @@ SK.loadProducts = async function () {
   const api = SK.config.api || {};
   if (!api.githubRepo) { SK.products = []; return []; }
   try {
-    const [owner, repo] = api.githubRepo.split('/');
-    const headers = { 'Accept': 'application/vnd.github.v3+json' };
-    if (api.githubToken && api.githubToken !== 'YOUR_GITHUB_TOKEN_HERE') headers['Authorization'] = 'token ' + api.githubToken;
-    const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/products.json`, { headers });
+    const r = await fetch(`/api/store?file=products.json&repo=${encodeURIComponent(api.githubRepo)}`);
     if (!r.ok) { SK.products = []; return []; }
     const data = await r.json();
     SK.products = JSON.parse(atob(data.content.replace(/\n/g, '')));

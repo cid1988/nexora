@@ -95,10 +95,10 @@ Log in with your admin password → **Add Product** → upload images → done.
 |---|---|
 | Homepage, product pages, cart, checkout | ✅ |
 | `config.json` design & settings | ✅ |
-| Products (loading) | ✅ via GitHub API + your token |
-| Admin — add / edit / delete products | ✅ via GitHub API + your token |
+| Products (loading) | ✅ via secure Vercel GitHub proxy |
+| Admin — add / edit / delete products | ✅ via secure Vercel GitHub proxy |
 | Image uploads (ImgBB) | ✅ |
-| Orders — saving, viewing, status updates | ✅ via GitHub API + your token |
+| Orders — saving, viewing, status updates | ✅ via secure Vercel GitHub proxy |
 | Cash on Delivery / Chat / PayPal / Razorpay checkout | ✅ works on GitHub Pages too |
 | Stripe card checkout | ✅ Vercel only — needs `STRIPE_SECRET_KEY` (see below) |
 | Auto-deploy on every commit | ✅ Vercel watches your repo |
@@ -139,8 +139,8 @@ No. `vercel.json` is already in the template. Just import and deploy.
 **Q: Will my products disappear after making the repo private?**
 No. Products are stored in `products.json` in your repo and read via the GitHub API using your token. Private or public, it works the same.
 
-**Q: Do I need to change my GitHub Token or ImgBB key?**
-No. Everything in `config.json` stays exactly the same.
+**Q: Where do I configure GitHub and ImgBB credentials?**
+In Vercel → **Settings → Environment Variables**, set `GITHUB_TOKEN`, `IMGBB_KEY`, `ADMIN_PASSWORD`, and a long random `ADMIN_SESSION_SECRET`, then redeploy. Never put these values in `config.json`.
 
 **Q: Can I still update my store from my phone?**
 Yes. Go to `yourstore.vercel.app/admin.html` from any browser.

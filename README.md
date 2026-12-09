@@ -184,7 +184,7 @@ Every checkout now collects full shipping details (name, phone, email, address, 
 
 **Orders:** every completed checkout is saved to `orders.json` in your repo (created automatically on the first order), the same way products are saved to `products.json`. Manage them in **`/admin.html` → Orders**: mark as New / In Process / Done / Blocked, view full customer details, message or call the customer directly, or delete an order.
 
-**⚠️ Privacy note:** because this is a static site, `config.json`'s GitHub token — and now customer orders — are only as private as your repo. On public GitHub Pages, anyone can read `orders.json`'s commit history, including customer names, phone numbers, and addresses. **Use Vercel with a private repo (see VERCEL-SETUP.md) before you have real customers checking out.** The admin dashboard will show a warning banner if it detects your repo is public.
+**⚠️ Privacy note:** customer orders are committed to `orders.json`; use a private repository before accepting real customer data. On Vercel, the GitHub token stays server-side and is never sent to the browser.
 
 ---
 
@@ -200,7 +200,7 @@ See [AI-SETUP.md](./AI-SETUP.md) for ready-made prompts to paste into Claude or 
 
 **ImgBB Key:** Register free at [imgbb.com](https://imgbb.com) → [api.imgbb.com](https://api.imgbb.com) → copy key.
 
-On Vercel with a private repo, your API keys in `config.json` are completely hidden from the public.
+**Vercel variables:** add `GITHUB_TOKEN`, `IMGBB_KEY`, `ADMIN_PASSWORD`, and a long random `ADMIN_SESSION_SECRET` in Project → Settings → Environment Variables, then redeploy. For compatibility, the first two also accept the names `githubToken` and `imgbbKey`. Do not add either credential to `config.json`.
 
 **Stripe Secret Key (Vercel only):** unlike the other keys above, this one must **never** go in `config.json` since that file is fetched by the browser. In your Vercel project → Settings → Environment Variables, add `STRIPE_SECRET_KEY` with your `sk_live_…` or `sk_test_…` value, then redeploy. This powers `api/create-checkout-session.js`. Stripe's **publishable key** (`pk_live_…`) is safe to put in `config.json` as usual.
 

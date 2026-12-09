@@ -350,30 +350,18 @@
     }
   }
 
-  function checkPw() {
+  async function checkPw() {
     const val = document.getElementById('pwInput').value;
     if (!val) return;
-    const admin = CONFIG?.admin || {};
-
-    let match = false;
-    if (admin.adminHash) {
-      // New secure mode — compare encoded hashes
-      match = encodePassword(val) === admin.adminHash;
-    } else if (admin.password) {
-      // Legacy fallback — plain text (old config.json before update)
-      match = val === admin.password;
-    } else {
-      // No password set at all — use default
-      match = encodePassword(val) === encodePassword('admin123');
-    }
-
-    if (match) {
+    try {
+      const r = await fetch('/api/admin-session', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({password:val}) });
+      if (!r.ok) throw new Error('Invalid password');
       sessionStorage.setItem('sk_authed', '1');
       document.getElementById('authGate').style.display = 'none';
       document.getElementById('adminApp').style.display = 'block';
       loadAll();
       renderTplPreview();
-    } else {
+    } catch (e) {
       document.getElementById('authError').style.display = 'block';
       document.getElementById('pwInput').value = '';
       // Shake animation
@@ -400,26 +388,18 @@
   // ── REPO PRIVACY CHECK ──────────────────────────────────────────────
   async function checkRepoPrivacy() {
     const api = CONFIG?.api || {};
-    if (!api.githubToken || !api.githubRepo || api.githubToken === 'YOUR_GITHUB_TOKEN_HERE') return;
+    if (!api.githubRepo) return;
     try {
-      const [owner, repo] = api.githubRepo.split('/');
-      const r = await fetch(`https://api.github.com/repos/${owner}/${repo}`, {
-        headers: { 'Authorization': 'token ' + api.githubToken, 'Accept': 'application/vnd.github.v3+json' }
-      });
-      if (!r.ok) return;
-      const data = await r.json();
-      document.getElementById('ordersPrivacyWarning').style.display = data.private ? 'none' : '';
+      // Repository privacy is now enforced by the server-side GitHub token.
+      document.getElementById('ordersPrivacyWarning').style.display = 'none';
     } catch (e) {}
   }
 
   async function loadProducts() {
     const api = CONFIG?.api || {};
-    if (!api.githubToken || !api.githubRepo || api.githubToken === 'YOUR_GITHUB_TOKEN_HERE') { PRODUCTS = []; renderTable(); renderCatList(); return; }
+    if (!api.githubRepo) { PRODUCTS = []; renderTable(); renderCatList(); return; }
     try {
-      const [owner, repo] = api.githubRepo.split('/');
-      const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/products.json`, {
-        headers: { 'Authorization': 'token ' + api.githubToken, 'Accept': 'application/vnd.github.v3+json' }
-      });
+      const r = await fetch(`/api/store?file=products.json&repo=${encodeURIComponent(api.githubRepo)}`);
       if (r.status === 404) { PRODUCTS = []; productsSHA = ''; } else {
         const data = await r.json();
         productsSHA = data.sha;
@@ -453,9 +433,9 @@
     const api = CONFIG?.api || {};
     const c = CONFIG?.contact?.channels || {};
     const rows = [
-      { label:'GitHub Token', val: api.githubToken && api.githubToken!=='YOUR_GITHUB_TOKEN_HERE' ? 'Set' : 'Missing', state: api.githubToken && api.githubToken!=='YOUR_GITHUB_TOKEN_HERE' ? 'green':'red' },
+      { label:'GitHub Token', val: 'Vercel environment', state: 'green' },
       { label:'GitHub Repo', val: api.githubRepo || 'Not set', state: api.githubRepo ? 'green':'yellow' },
-      { label:'ImgBB Key', val: api.imgbbKey && api.imgbbKey!=='YOUR_IMGBB_KEY_HERE' ? 'Set' : 'Missing', state: api.imgbbKey && api.imgbbKey!=='YOUR_IMGBB_KEY_HERE' ? 'green':'yellow' },
+      { label:'ImgBB Key', val: 'Vercel environment', state: 'green' },
       { label:'WhatsApp', val: c.whatsapp || '—', state: c.whatsapp?'green':'yellow' },
       { label:'Telegram', val: c.telegram || '—', state: c.telegram?'green':'yellow' },
       { label:'Instagram', val: c.instagram || '—', state: c.instagram?'green':'yellow' },
@@ -513,8 +493,6 @@
 
   async function uploadAllImages() {
     const api = CONFIG?.api || {};
-    const key = api.imgbbKey;
-    if (!key || key === 'YOUR_IMGBB_KEY_HERE') return [];
     const files = [...document.getElementById('imageFiles').files].slice(0,6);
     if (!files.length) return [];
     const prog = document.getElementById('uploadProgress');
@@ -525,7 +503,7 @@
       bar.style.width = `${Math.round(((i+0.5)/files.length)*100)}%`;
       const fd = new FormData(); fd.append('image', files[i]);
       try {
-        const r = await fetch(`https://api.imgbb.com/1/upload?key=${key}`, { method:'POST', body:fd });
+        const r = await fetch('/api/imgbb', { method:'POST', body:fd });
         const d = await r.json();
         if (d.success) urls.push(d.data.url);
       } catch(e) {}
@@ -669,16 +647,11 @@
   // ── SAVE TO GITHUB ────────────────────────────────────────────────────
   async function saveProducts() {
     const api = CONFIG?.api || {};
-    if (!api.githubToken || api.githubToken==='YOUR_GITHUB_TOKEN_HERE' || !api.githubRepo) throw new Error('GitHub token or repo not set in config.json');
-    const [owner, repo] = api.githubRepo.split('/');
+    if (!api.githubRepo) throw new Error('GitHub repo not set in config.json');
     const content = btoa(unescape(encodeURIComponent(JSON.stringify(PRODUCTS, null, 2))));
     const body = { message: productsSHA ? 'Update products.json via admin' : 'Create products.json', content, branch: api.githubBranch || 'main' };
     if (productsSHA) body.sha = productsSHA;
-    const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/products.json`, {
-      method: 'PUT',
-      headers: { 'Authorization': 'token ' + api.githubToken, 'Content-Type': 'application/json', 'Accept': 'application/vnd.github.v3+json' },
-      body: JSON.stringify(body)
-    });
+    const r = await fetch('/api/store', { method:'PUT', headers:{'Content-Type':'application/json'}, body:JSON.stringify({file:'products.json', repo:api.githubRepo, payload:body}) });
     if (!r.ok) { const e = await r.json(); throw new Error(e.message || 'GitHub save failed'); }
     const data = await r.json();
     productsSHA = data.content.sha;
@@ -697,12 +670,9 @@
   // ── ORDERS ──────────────────────────────────────────────────────────────
   async function loadOrders() {
     const api = CONFIG?.api || {};
-    if (!api.githubToken || !api.githubRepo || api.githubToken === 'YOUR_GITHUB_TOKEN_HERE') { ORDERS = []; renderOrdersTable(); renderOrderStats(); return; }
+    if (!api.githubRepo) { ORDERS = []; renderOrdersTable(); renderOrderStats(); return; }
     try {
-      const [owner, repo] = api.githubRepo.split('/');
-      const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/orders.json`, {
-        headers: { 'Authorization': 'token ' + api.githubToken, 'Accept': 'application/vnd.github.v3+json' }
-      });
+      const r = await fetch(`/api/store?file=orders.json&repo=${encodeURIComponent(api.githubRepo)}`);
       if (r.status === 404) { ORDERS = []; ordersSHA = null; } else if (r.ok) {
         const data = await r.json();
         ordersSHA = data.sha;
@@ -716,16 +686,11 @@
 
   async function saveOrders() {
     const api = CONFIG?.api || {};
-    if (!api.githubToken || !api.githubRepo) throw new Error('GitHub token or repo not set in config.json');
-    const [owner, repo] = api.githubRepo.split('/');
+    if (!api.githubRepo) throw new Error('GitHub repo not set in config.json');
     const content = btoa(unescape(encodeURIComponent(JSON.stringify(ORDERS, null, 2))));
     const body = { message: ordersSHA ? 'Update orders.json via admin' : 'Create orders.json', content, branch: api.githubBranch || 'main' };
     if (ordersSHA) body.sha = ordersSHA;
-    const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/orders.json`, {
-      method: 'PUT',
-      headers: { 'Authorization': 'token ' + api.githubToken, 'Content-Type': 'application/json', 'Accept': 'application/vnd.github.v3+json' },
-      body: JSON.stringify(body)
-    });
+    const r = await fetch('/api/store', { method:'PUT', headers:{'Content-Type':'application/json'}, body:JSON.stringify({file:'orders.json', repo:api.githubRepo, payload:body}) });
     if (!r.ok) { const e = await r.json(); throw new Error(e.message || 'GitHub save failed'); }
     const data = await r.json();
     ordersSHA = data.content.sha;

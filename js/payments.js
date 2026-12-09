@@ -120,7 +120,7 @@ SK.buildOrderObject = function (method) {
 // ── GITHUB PERSISTENCE (orders.json) — mirrors admin.html's product save pattern
 SK.saveOrder = async function (order) {
   const api = SK.config.api || {};
-  if (!api.githubToken || api.githubToken === 'YOUR_GITHUB_TOKEN_HERE' || !api.githubRepo) {
+  if (!api.githubRepo) {
     // No GitHub configured — keep a local fallback so the order isn't silently lost
     try {
       const pending = JSON.parse(localStorage.getItem('sk_pending_orders') || '[]');
@@ -130,27 +130,9 @@ SK.saveOrder = async function (order) {
     return false;
   }
   try {
-    const [owner, repo] = api.githubRepo.split('/');
-    const headers = { 'Authorization': 'token ' + api.githubToken, 'Accept': 'application/vnd.github.v3+json' };
-    let orders = [];
-    let sha = null;
-    const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/orders.json`, { headers });
-    if (r.ok) {
-      const data = await r.json();
-      sha = data.sha;
-      try { orders = JSON.parse(atob(data.content.replace(/\n/g, ''))); } catch (e) { orders = []; }
-    }
-    orders.unshift(order);
-    const body = {
-      message: sha ? `New order ${order.id} via checkout` : 'Create orders.json',
-      content: btoa(unescape(encodeURIComponent(JSON.stringify(orders, null, 2)))),
-      branch: api.githubBranch || 'main',
-    };
-    if (sha) body.sha = sha;
-    const put = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/orders.json`, {
-      method: 'PUT',
-      headers: { ...headers, 'Content-Type': 'application/json' },
-      body: JSON.stringify(body),
+    const put = await fetch('/api/orders', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ repo: api.githubRepo, branch: api.githubBranch || 'main', order }),
     });
     return put.ok;
   } catch (e) {
@@ -165,23 +147,9 @@ SK.saveOrder = async function (order) {
 
 // Best-effort status update after an async payment redirect completes (Stripe/PayPal/Razorpay)
 SK.markOrderPaid = async function (orderId) {
-  const api = SK.config.api || {};
-  if (!api.githubToken || api.githubToken === 'YOUR_GITHUB_TOKEN_HERE' || !api.githubRepo) return false;
-  try {
-    const [owner, repo] = api.githubRepo.split('/');
-    const headers = { 'Authorization': 'token ' + api.githubToken, 'Accept': 'application/vnd.github.v3+json' };
-    const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/orders.json`, { headers });
-    if (!r.ok) return false;
-    const data = await r.json();
-    const sha = data.sha;
-    const orders = JSON.parse(atob(data.content.replace(/\n/g, '')));
-    const o = orders.find(x => x.id === orderId);
-    if (!o) return false;
-    o.paymentStatus = 'paid';
-    const body = { message: `Mark ${orderId} paid`, content: btoa(unescape(encodeURIComponent(JSON.stringify(orders, null, 2)))), sha, branch: api.githubBranch || 'main' };
-    const put = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/orders.json`, { method: 'PUT', headers: { ...headers, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-    return put.ok;
-  } catch (e) { return false; }
+  // Payment status must be confirmed server-side by the payment provider.
+  // The order remains pending until it is updated from the protected admin UI.
+  return false;
 };
 
 // ── SCRIPT LOADER ──────────────────────────────────────────────

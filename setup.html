@@ -252,8 +252,7 @@
     <div class="step-desc">These power the admin dashboard — product storage and image uploads.</div>
     <div class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;display:inline-block;vertical-align:-2px"><circle cx="8" cy="15" r="4"/><path d="m10.5 12.5 8-8M16 6l2 2M13 9l2 2"/></svg> <strong>GitHub Token:</strong> Settings → Developer settings → Tokens (classic) → Generate new token → tick <strong>repo</strong> scope.<br><br><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;display:inline-block;vertical-align:-2px"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m21 15-5-5L5 21"/></svg> <strong>ImgBB Key:</strong> Free at <strong>api.imgbb.com</strong> — just sign up and copy your key.</div>
     <div class="frow"><label>GitHub Repo <sub>username/repo-name</sub></label><input class="fi" id="s4repo" placeholder="johndoe/my-store" /></div>
-    <div class="frow"><label>GitHub Personal Access Token</label><input class="fi" id="s4token" placeholder="ghp_…" type="password" /></div>
-    <div class="frow"><label>ImgBB API Key</label><input class="fi" id="s4imgbb" placeholder="your-imgbb-api-key" /></div>
+    <div class="hint"><strong>Vercel:</strong> add <code>GITHUB_TOKEN</code>, <code>IMGBB_KEY</code>, <code>ADMIN_PASSWORD</code>, and <code>ADMIN_SESSION_SECRET</code> in Project Settings → Environment Variables. They are never added to <code>config.json</code>.</div>
     <div class="frow"><label>Admin Password <sub>(for admin.html)</sub></label><input class="fi" id="s4pw" placeholder="Choose a strong password" type="password" /></div>
     <div class="step-nav"><button class="btn-back" onclick="go(7)">← Back</button><button class="btn-next" onclick="go(9)">Next →</button></div>
   </div>
@@ -403,7 +402,7 @@
       },
       congrats:{ heading:v('cgHeading')||'Order Placed Successfully!', message:v('cgMessage')||"Thank you for shopping with us. We'll get your order ready right away.", imageUrl:v('cgImage'), videoUrl:v('cgVideo'), audioUrl:v('cgAudio') },
       features:{ search:chk('f-search'), categories:chk('f-cats'), cart:chk('f-cart'), relatedProducts:chk('f-related'), productSpecs:chk('f-specs'), stockBadge:true, floatingContact:chk('f-float'), recentlyViewed:true },
-      api:{ imgbbKey:v('s4imgbb')||'YOUR_IMGBB_KEY_HERE', githubToken:v('s4token')||'YOUR_GITHUB_TOKEN_HERE', githubRepo:v('s4repo')||'username/my-store', githubBranch:'main' },
+      api:{ githubRepo:v('s4repo')||'username/my-store', githubBranch:'main' },
       admin:{ adminHash: encodePassword(v('s4pw')||'admin123') },
       footer:{ tagline:v('s1name')||'My Store', showPoweredBy:true },
       about:{ story:v('s6story'), mission:v('s6mission') },
