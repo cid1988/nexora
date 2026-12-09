@@ -1,5 +1,5 @@
 /* ============================================================
-   StorefrontKit — payments.js  (shared across all checkout pages)
+   Nexora — payments.js  (shared across all checkout pages)
    Handles: shipping form, payment method selection, order
    creation + GitHub persistence, and dispatch to each payment
    processor (COD, Social/Chat, Stripe, PayPal, Razorpay).
@@ -19,11 +19,11 @@ Object.assign(SK.ICONS || (SK.ICONS = {}), {
 
 // ── PAYMENT METHOD METADATA ───────────────────────────────────
 SK.PAYMENT_META = {
-  cod:      { label: 'Cash on Delivery', desc: 'Pay when your order arrives',        icon: 'truck',  bg: '#22c55e' },
-  social:   { label: 'Order via Chat',   desc: 'Send your order over WhatsApp/etc.', icon: 'chat',   bg: '#6366f1' },
-  stripe:   { label: 'Card Payment',     desc: 'Pay securely by card (Stripe)',      icon: 'card',   bg: '#635bff' },
-  paypal:   { label: 'PayPal',           desc: 'Pay with your PayPal account',       icon: 'paypal', bg: '#0070ba' },
-  razorpay: { label: 'UPI / Card / Bank', desc: 'Pay via Razorpay',                  icon: 'bolt2',  bg: '#0c2451' },
+  cod:      { label: 'Pago contra entrega', desc: 'Paga cuando llegue tu pedido',        icon: 'truck',  bg: '#22c55e' },
+  social:   { label: 'Realiza tu pedido por chat',   desc: 'Envía tu pedido a través de WhatsApp/etc.', icon: 'chat',   bg: '#6366f1' },
+  stripe:   { label: 'Pago con tarjeta',     desc: 'Paga de forma segura con tarjeta (Stripe)',      icon: 'card',   bg: '#635bff' },
+  paypal:   { label: 'PayPal',           desc: 'Paga con tu cuenta de PayPal',       icon: 'paypal', bg: '#0070ba' },
+  razorpay: { label: 'UPI / Tarjeta / Banco', desc: 'Paga a través de Razorpay',                  icon: 'bolt2',  bg: '#0c2451' },
 };
 
 // Returns the ordered list of payment method keys that are enabled in config.json
@@ -254,7 +254,7 @@ SK.placeOrder = async function (homeFile, btnEl) {
       SK.toast('Something went wrong. Please try again.', 'error');
     }
   }
-  if (btnEl) { btnEl.disabled = false; btnEl.textContent = btnEl.dataset._label || 'Place Order'; }
+  if (btnEl) { btnEl.disabled = false; btnEl.textContent = btnEl.dataset._label || 'Realizar pedido'; }
 };
 
 // ── PAYPAL BUTTON (renders in place of the generic Place Order button) ──

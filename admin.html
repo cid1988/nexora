@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Admin — StorefrontKit</title>
+  <title>Admin — Nexora</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" />
   <style>
     *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
@@ -143,14 +143,14 @@
 <!-- AUTH -->
 <div id="authGate">
   <div class="auth-card">
-    <span class="auth-logo"><svg viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;display:inline;vertical-align:-3px"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg> StorefrontKit</span>
+    <span class="auth-logo"><svg viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;display:inline;vertical-align:-3px"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg> Nexora</span>
     <div style="margin-bottom:16px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:32px;height:32px"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
     <h1>Admin Dashboard</h1>
-    <p>Enter your admin password to continue</p>
+    <p>Introduce tu contraseña de administrador para continuar</p>
     <input type="password" class="auth-input" id="pwInput" placeholder="••••••••" onkeydown="if(event.key==='Enter')checkPw()" />
     <button class="auth-btn" onclick="checkPw()">Enter Dashboard</button>
-    <div class="auth-error" id="authError">Wrong password. Try again.</div>
-    <p style="margin-top:18px;font-size:11px;color:var(--text3)">Password configured during <a href="./setup.html" style="color:var(--primary);text-decoration:none">setup</a></p>
+    <div class="auth-error" id="authError">Contraseña incorrecta. Inténtalo de nuevo.</div>
+    <p style="margin-top:18px;font-size:11px;color:var(--text3)">Contraseña configurada durante <a href="./setup.html" style="color:var(--primary);text-decoration:none">la configuración</a></p>
   </div>
 </div>
 

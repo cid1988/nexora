@@ -7,7 +7,7 @@ No coding needed. Paste this prompt into Claude, ChatGPT, or any AI to fully cus
 ## The Master Prompt (copy → paste into your AI)
 
 ```
-I have an open-source e-commerce store called StorefrontKit.
+I have an open-source e-commerce store called Nexora.
 
 Here is my current config.json:
 [PASTE YOUR ENTIRE config.json HERE]
@@ -172,7 +172,7 @@ Stock values: `in_stock` / `limited` / `out_of_stock`
 
 ## Store Pages
 
-StorefrontKit ships with 7 templates (see [README](./README.md) for previews). Each follows the same URL pattern — template 1 has no number, templates 2-7 add the number to every filename:
+Nexora ships with 7 templates (see [README](./README.md) for previews). Each follows the same URL pattern — template 1 has no number, templates 2-7 add the number to every filename:
 
 | Page | Template 1 | Templates 2-7 |
 |---|---|---|
