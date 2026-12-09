@@ -152,10 +152,10 @@
   <div class="vlx-grid" id="vlxGrid"></div>
 </section>
 
-<div class="vlx-promo">
+<!-- <div class="vlx-promo">
   <div><img src="./assets/templates/template2/promo-1.jpg" alt="" onerror="this.style.opacity=0"><h3>Run Collection</h3></div>
   <div><img src="./assets/templates/template2/promo-2.jpg" alt="" onerror="this.style.opacity=0"><h3>Street Essentials</h3></div>
-</div>
+</div> -->
 
 <footer class="vlx-foot">
   <div class="vlx-footgrid">
@@ -182,7 +182,7 @@
     const imgs = SK.getProductImages(p);
     const stock = SK.stockLabel(p.stock);
     const onSale = p.oldPrice && p.oldPrice > p.price;
-    return `<div class="vlx-card" onclick="location.href='./product2.html?id=${p.id}'">
+    return `<div class="vlx-card" onclick="location.href='./product.html?id=${p.id}'">
       <div class="vlx-cardimg">
         ${onSale ? '<span class="vlx-badge">Sale</span>' : (p.badge ? `<span class="vlx-badge">${p.badge}</span>` : '')}
         <img src="${imgs[0]}" alt="${p.name}" loading="lazy">
