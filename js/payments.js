@@ -44,7 +44,7 @@ SK.renderPaymentMethods = function (containerId, onSelect) {
   if (!el) return;
   const enabled = SK.getEnabledPaymentMethods();
   if (!enabled.length) {
-    el.innerHTML = `<div style="font-size:13px;color:var(--skx-mute,#888)">No payment method configured. <a href="./admin.html" style="color:var(--skx-accent,#6366f1)">Set one up</a>.</div>`;
+    el.innerHTML = `<div style="font-size:13px;color:var(--skx-mute,#888)">No hay ningún método de pago configurado. <a href="./admin.html" style="color:var(--skx-accent,#6366f1)">Prepara uno</a>.</div>`;
     return;
   }
   el.innerHTML = enabled.map((key, i) => {
