@@ -557,7 +557,9 @@
 
     const btn = document.getElementById('addBtn');
     const isEdit = !!editingId;
-    btn.disabled = true; btn.textContent = isEdit ? 'Actualizando…' : 'Guardando…';
+    btn.disabled = true;
+    const addBtnLabel = document.getElementById('addBtnLabel');
+    if (addBtnLabel) addBtnLabel.textContent = isEdit ? 'Actualizando…' : 'Guardando…';
     try {
       // Get image URLs
       let images = await uploadAllImages();
