@@ -6,7 +6,7 @@
     "favicon": "",
     "currency": "Pesos",
     "currencySymbol": "$",
-    "template": "1 - Default"
+    "template": "2 - Velocity"
   },
   "design": {
     "theme": "dark",
