@@ -1,6 +1,6 @@
 {
   "store": {
-    "name": "Nexora",
+    "name": "Noovik",
     "tagline": "",
     "logo": "",
     "favicon": "",
@@ -41,9 +41,9 @@
   "contact": {
     "channels": {
       "whatsapp": "1523870994",
-      "instagram": "nexora",
-      "facebook": "facebook.com/nexora",
-      "email": "nexora@gmail.com",
+      "instagram": "noovik",
+      "facebook": "facebook.com/noovik",
+      "email": "noovik.store@gmail.com",
       "phone": "+541123870994"
     },
     "primaryChannel": "whatsapp",
@@ -118,7 +118,7 @@
     "adminHash": "M2UzYzNlN2U3ODdmNzc3NQ=="
   },
   "footer": {
-    "tagline": "Nexora",
+    "tagline": "Noovik",
     "showPoweredBy": true
   },
   "about": {
@@ -126,12 +126,12 @@
     "mission": ""
   },
   "business": {
-    "legalName": "Nexora",
+    "legalName": "Noovik",
     "address": "",
-    "supportEmail": "nexora@gmail.com",
+    "supportEmail": "noovik.store@gmail.com",
     "supportPhone": "+541123870994",
     "returnsWindowDays": "30",
-    "shippingNote": "Los despachos se procesan habitualmente 2 dias despues de la compra."
+    "shippingNote": "Los equipos pueden ser despachados en el dia o al siguiente segun el horario de la compra."
   },
   "legal": {
     "privacyNotes": "",

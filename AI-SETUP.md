@@ -172,7 +172,7 @@ Stock values: `in_stock` / `limited` / `out_of_stock`
 
 ## Store Pages
 
-Nexora ships with 7 templates (see [README](./README.md) for previews). Each follows the same URL pattern — template 1 has no number, templates 2-7 add the number to every filename:
+Noovik ships with 7 templates (see [README](./README.md) for previews). Each follows the same URL pattern — template 1 has no number, templates 2-7 add the number to every filename:
 
 | Page | Template 1 | Templates 2-7 |
 |---|---|---|

@@ -1,4 +1,4 @@
-# Nexora
+# Noovik
 
 **Free, open-source e-commerce store builder. Click "Use this template," configure it, ship it. No coding required.**
 
