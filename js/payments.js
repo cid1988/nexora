@@ -64,14 +64,20 @@ SK.renderPaymentMethods = function (containerId, onSelect) {
 };
 
 // ── SHIPPING FORM ──────────────────────────────────────────────
-SK.SHIPPING_FIELDS = ['ckName', 'ckPhone', 'ckEmail', 'ckAddr1', 'ckAddr2', 'ckCity', 'ckState', 'ckZip', 'ckCountry', 'ckNotes'];
+SK.SHIPPING_FIELDS = [
+  'ckName', 'ckPhone', 'ckEmail', 'ckAddr1', 'ckAddr2', 'ckCity', 'ckState', 'ckZip',
+  // 'ckCountry',
+  'ckNotes',
+];
 
 SK.collectShipping = function () {
   const g = id => (document.getElementById(id)?.value || '').trim();
   return {
     name: g('ckName'), phone: g('ckPhone'), email: g('ckEmail'),
     address1: g('ckAddr1'), address2: g('ckAddr2'), city: g('ckCity'),
-    state: g('ckState'), zip: g('ckZip'), country: g('ckCountry'), notes: g('ckNotes'),
+    state: g('ckState'), zip: g('ckZip'),
+    // country: g('ckCountry'),
+    notes: g('ckNotes'),
   };
 };
 
@@ -83,12 +89,15 @@ SK.validateShipping = function (data) {
   if (chk.requireEmail && !data.email) errs.push('Email is required');
   if (!data.address1) errs.push('Address is required');
   if (!data.city) errs.push('City is required');
-  if (!data.country) errs.push('Country is required');
+  // if (!data.country) errs.push('Country is required');
   return { valid: errs.length === 0, errors: errs };
 };
 
 SK.highlightShippingErrors = function () {
-  const req = { ckName: 'name', ckPhone: 'phone', ckAddr1: 'address1', ckCity: 'city', ckCountry: 'country' };
+  const req = {
+    ckName: 'name', ckPhone: 'phone', ckAddr1: 'address1', ckCity: 'city',
+    // ckCountry: 'country',
+  };
   Object.keys(req).forEach(id => {
     const el = document.getElementById(id);
     if (!el) return;
@@ -200,7 +209,10 @@ SK.placeOrder = async function (homeFile, btnEl) {
       const channels = c.channels || {};
       const checkoutChannels = c.checkoutChannels?.length ? c.checkoutChannels : Object.keys(channels).filter(k => channels[k]);
       const firstChannel = checkoutChannels.find(ch => channels[ch]) || c.primaryChannel;
-      const msg = SK.buildOrderMessage() + `\n\nName: ${shipping.name}\nPhone: ${shipping.phone}\nAddress: ${[shipping.address1, shipping.address2, shipping.city, shipping.state, shipping.zip, shipping.country].filter(Boolean).join(', ')}`;
+      const msg = SK.buildOrderMessage() + `\n\nName: ${shipping.name}\nPhone: ${shipping.phone}\nAddress: ${[
+        shipping.address1, shipping.address2, shipping.city, shipping.state, shipping.zip,
+        // shipping.country,
+      ].filter(Boolean).join(', ')}`;
       const url = SK.contactUrl(firstChannel, msg);
       if (url) window.open(url, '_blank');
       SK.goToCongrats(order.id, homeFile, { method: 'social' });
