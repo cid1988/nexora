@@ -298,7 +298,7 @@ SK.renderPlaceOrderArea = function (containerId, homeFile) {
       el.innerHTML = `<div id="skPayPalArea"></div>`;
       SK.renderPayPalButton('skPayPalArea', homeFile);
     } else {
-      const labels = { cod: 'Place Order — Cash on Delivery', social: 'Send Order via Chat', stripe: 'Continue to Card Payment', razorpay: 'Pay Now' };
+      const labels = { cod: 'Realizar pedido — Pago contra entrega', social: 'Enviar pedido por chat', stripe: 'Continuar al pago con tarjeta', razorpay: 'Pagar ahora' };
       el.innerHTML = `<button type="button" class="skx-place-btn" onclick="SK.placeOrder('${homeFile}', this)">${labels[method] || 'Place Order'}</button>`;
     }
   };
