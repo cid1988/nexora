@@ -1,5 +1,20 @@
 [
   {
+    "id": "p_1796841259898",
+    "name": "asddasd",
+    "images": [],
+    "image": "",
+    "price": 100,
+    "oldPrice": 90,
+    "category": "",
+    "badge": "",
+    "stock": "in_stock",
+    "description": "wwqew vqwevqwevqwveq",
+    "specs": {},
+    "featured": false,
+    "createdAt": "2026-12-09T18:34:19.898Z"
+  },
+  {
     "id": "p_1796838918186",
     "name": "asdasdasd",
     "images": [],
@@ -26,7 +41,7 @@
     "category": "Celulares",
     "badge": "Nuevo",
     "stock": "in_stock",
-    "description": "Conoce el Google Pixel 11, un smartphone que combina un diseÃ±o icÃ³nico con la Ãºltima evoluciÃ³n de la cÃ¡mara Pixel. La inteligencia Gemini te ayuda a manejar detalles para que siempre estÃ©s presente. Cuenta con la barra de cÃ¡mara mÃ¡s delgada de su clase, un respaldo satinado suave y protecciÃ³n ultradurable contra agua y polvo IP68, diseÃ±ado para durar aÃ±os. Con una baterÃ­a de mÃ¡s de 30 horas y carga inalÃ¡mbrica mejorada, tu Google Pixel 11 puede cargar un 25% mÃ¡s rÃ¡pido que antes. AdemÃ¡s, ofrece hasta 55% de carga en aproximadamente 30 minutos con carga rÃ¡pida por cable. La cÃ¡mara Google Pixel evoluciona con un super zoom de 30x y Night Sight para fotos, retratos y panoramas nÃ­tidos en condiciones de poca luz. Compatible con dispositivos Android, Bluetooth, Fitbit, Google Pixel Buds, Google Pixel Smart Watch y Google Pixel Tag. Dimensiones: 6.01 x 2.83 x 0.33 pulgadas; Peso: 7.2 onzas.",
+    "description": "Conoce el Google Pixel 11, un smartphone que combina un diseÃÂ±o icÃÂ³nico con la ÃÂºltima evoluciÃÂ³n de la cÃÂ¡mara Pixel. La inteligencia Gemini te ayuda a manejar detalles para que siempre estÃÂ©s presente. Cuenta con la barra de cÃÂ¡mara mÃÂ¡s delgada de su clase, un respaldo satinado suave y protecciÃÂ³n ultradurable contra agua y polvo IP68, diseÃÂ±ado para durar aÃÂ±os. Con una baterÃÂ­a de mÃÂ¡s de 30 horas y carga inalÃÂ¡mbrica mejorada, tu Google Pixel 11 puede cargar un 25% mÃÂ¡s rÃÂ¡pido que antes. AdemÃÂ¡s, ofrece hasta 55% de carga en aproximadamente 30 minutos con carga rÃÂ¡pida por cable. La cÃÂ¡mara Google Pixel evoluciona con un super zoom de 30x y Night Sight para fotos, retratos y panoramas nÃÂ­tidos en condiciones de poca luz. Compatible con dispositivos Android, Bluetooth, Fitbit, Google Pixel Buds, Google Pixel Smart Watch y Google Pixel Tag. Dimensiones: 6.01 x 2.83 x 0.33 pulgadas; Peso: 7.2 onzas.",
     "specs": {},
     "featured": false,
     "createdAt": "2026-12-09T17:09:12.418Z"
