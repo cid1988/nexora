@@ -2,7 +2,7 @@
   {
     "id": "ORDMXGRSXLN",
     "createdAt": "2026-12-09T23:43:56.486Z",
-    "status": "new",
+    "status": "done",
     "paymentMethod": "cod",
     "paymentStatus": "cod",
     "customer": {
@@ -11,7 +11,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "Morón",
+      "city": "MorÃ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "notes": ""
@@ -41,7 +41,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "MorÃ³n",
+      "city": "MorÃÂ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "country": "Argentina",
@@ -72,7 +72,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "MorÃ³n",
+      "city": "MorÃÂ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "country": "Argentina",
