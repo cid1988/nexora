@@ -79,7 +79,7 @@
       </div>
       <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
         <div class="vlx-ltotal">${SK.price(item.price*item.qty)}</div>
-        <button class="vlx-remove" onclick="SK.removeFromCart(${item.id});render()" title="Remove">
+        <button class="vlx-remove" data-id="${item.id}" onclick="SK.removeFromCart(this.dataset.id);render()" title="Remove">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
