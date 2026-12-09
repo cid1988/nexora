@@ -127,7 +127,7 @@
 <script src="./js/app.js"></script>
 <script>
   const qs = new URLSearchParams(location.search);
-  const productId = parseInt(qs.get('id'));
+  const productId = qs.get('id');
   let currentProduct = null, qty = 1, imgs = [];
 
   function changeQty(d){ qty = Math.max(1, qty + d); document.getElementById('qtyVal').textContent = qty; }
