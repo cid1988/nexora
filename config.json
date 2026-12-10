@@ -53,7 +53,7 @@
       "facebook",
       "email"
     ],
-    "orderMessage": "Hola, hice la siguiente compra",
+    "orderMessage": "¡Hola! Quiero realizar esta compra.",
     "floatingButton": true,
     "floatingChannel": "whatsapp"
   },
