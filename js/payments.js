@@ -209,7 +209,7 @@ SK.placeOrder = async function (homeFile, btnEl) {
       const channels = c.channels || {};
       const checkoutChannels = c.checkoutChannels?.length ? c.checkoutChannels : Object.keys(channels).filter(k => channels[k]);
       const firstChannel = checkoutChannels.find(ch => channels[ch]) || c.primaryChannel;
-      const msg = SK.buildOrderMessage() + `\n\nName: ${shipping.name}\nPhone: ${shipping.phone}\nAddress: ${[
+      const msg = SK.buildOrderMessage() + `\n\nNombre: ${shipping.name}\nTelefono: ${shipping.phone}\nDirección: ${[
         shipping.address1, shipping.address2, shipping.city, shipping.state, shipping.zip,
         // shipping.country,
       ].filter(Boolean).join(', ')}`;
