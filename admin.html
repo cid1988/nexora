@@ -764,11 +764,11 @@
         ${statuses.map(s => `<button class="ord-status-btn ${(o.status||'new')===s?'active '+s:''}" style="margin-right:6px;margin-bottom:6px" onclick="setOrderStatus('${o.id}','${s}')">${s.replace('_',' ')}</button>`).join('')}
       </div>
 
-      <div class="ord-detail-row"><span>Name</span><span>${c.name || '—'}</span></div>
-      <div class="ord-detail-row"><span>Phone</span><span>${c.phone || '—'}</span></div>
+      <div class="ord-detail-row"><span>Nombre</span><span>${c.name || '—'}</span></div>
+      <div class="ord-detail-row"><span>Telefono</span><span>${c.phone || '—'}</span></div>
       <div class="ord-detail-row"><span>Email</span><span>${c.email || '—'}</span></div>
-      <div class="ord-detail-row"><span>Address</span><span>${address || '—'}</span></div>
-      ${c.notes ? `<div class="ord-detail-row"><span>Notes</span><span>${c.notes}</span></div>` : ''}
+      <div class="ord-detail-row"><span>Dirección</span><span>${address || '—'}</span></div>
+      ${c.notes ? `<div class="ord-detail-row"><span>Notas</span><span>${c.notes}</span></div>` : ''}
       <div class="ord-detail-row"><span>Payment</span><span>${PAY_METHOD_LABEL[o.paymentMethod] || o.paymentMethod} (${o.paymentStatus || '—'})</span></div>
 
       <div style="margin:16px 0 10px;font-size:12px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:1px">Items</div>
