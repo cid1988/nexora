@@ -62,5 +62,59 @@
     "specs": {},
     "featured": false,
     "createdAt": "2026-12-09T15:19:14.168Z"
+  },
+  {
+    "id": "p_note15proplus",
+    "name": "Xiaomi Redmi Note 15 Pro Plus",
+    "images": [],
+    "image": "",
+    "price": 805000,
+    "oldPrice": null,
+    "category": "Celulares",
+    "badge": "TOP 3",
+    "stock": "in_stock",
+    "description": "Xiaomi Redmi Note 15 Pro Plus. Un equipo ideal para quienes buscan rendimiento, tecnología y una gran experiencia móvil. Configuración de 512 GB de almacenamiento y 12 GB de RAM.",
+    "specs": {
+      "Almacenamiento": "512 GB",
+      "Memoria RAM": "12 GB"
+    },
+    "featured": true,
+    "createdAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "p_pocox8pro",
+    "name": "Xiaomi Poco X8 Pro",
+    "images": [],
+    "image": "",
+    "price": 840000,
+    "oldPrice": null,
+    "category": "Celulares",
+    "badge": "TOP 3",
+    "stock": "in_stock",
+    "description": "Xiaomi Poco X8 Pro. Un smartphone pensado para ofrecer potencia y rendimiento en tu día a día. Configuración de 512 GB de almacenamiento y 12 GB de RAM.",
+    "specs": {
+      "Almacenamiento": "512 GB",
+      "Memoria RAM": "12 GB"
+    },
+    "featured": true,
+    "createdAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "p_xiaomi17tleica",
+    "name": "Xiaomi 17T Leica",
+    "images": [],
+    "image": "",
+    "price": 1080000,
+    "oldPrice": null,
+    "category": "Celulares",
+    "badge": "TOP 3",
+    "stock": "in_stock",
+    "description": "Xiaomi 17T Leica. Un smartphone con identidad premium y una propuesta fotográfica destacada. Configuración de 512 GB de almacenamiento y 12 GB de RAM.",
+    "specs": {
+      "Almacenamiento": "512 GB",
+      "Memoria RAM": "12 GB"
+    },
+    "featured": true,
+    "createdAt": "2026-12-10T00:00:00.000Z"
   }
 ]
