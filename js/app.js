@@ -228,7 +228,7 @@ SK.buildOrderMessage = function () {
   const lines = cart.map(i => `• ${i.name} x${i.qty} = ${SK.price(i.price * i.qty)}`).join('\n');
   const total = SK.cartTotal();
   const orderId = SK._getOrderId();
-  return `${base}\n\n*Order #${orderId}*\n${lines}\n\n*Total: ${SK.price(total)}*\n*Pago: Contra entrega*`;
+  return `${base}\n\n*N° Orden #${orderId}*\n${lines}\n\n*Total: ${SK.price(total)}*\n*Pago: Contra entrega*`;
 };
 
 SK._getOrderId = function () {
