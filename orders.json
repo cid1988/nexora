@@ -1,6 +1,72 @@
 [
   {
     "id": "ORDMXHZYAOR",
+    "createdAt": "2026-12-10T20:48:10.089Z",
+    "status": "new",
+    "paymentMethod": "social",
+    "paymentStatus": "pending",
+    "customer": {
+      "name": "jose mario",
+      "phone": "+541123870994",
+      "email": "perellopablo1988@gmail.com",
+      "address1": "Sta Fe 913",
+      "address2": "",
+      "city": "Morón",
+      "state": "Buenos Aires",
+      "zip": "B1708",
+      "notes": "asd awsda qwds"
+    },
+    "items": [
+      {
+        "id": "p_note15proplus",
+        "name": "Xiaomi Redmi Note 15 Pro Plus",
+        "price": 805000,
+        "qty": 1
+      },
+      {
+        "id": "p_1796836152418",
+        "name": "Google pixel 11",
+        "price": 1015,
+        "qty": 2
+      }
+    ],
+    "total": 807030,
+    "currency": "Pesos",
+    "currencySymbol": "$",
+    "storeName": "Noovik"
+  },
+  {
+    "id": "ORDMXHZYAOR",
+    "createdAt": "2026-12-10T20:47:11.153Z",
+    "status": "new",
+    "paymentMethod": "cod",
+    "paymentStatus": "cod",
+    "customer": {
+      "name": "jose mario",
+      "phone": "+541123870994",
+      "email": "perellopablo1988@gmail.com",
+      "address1": "Sta Fe 913",
+      "address2": "",
+      "city": "Morón",
+      "state": "Buenos Aires",
+      "zip": "B1708",
+      "notes": "asda asdasca dsasd"
+    },
+    "items": [
+      {
+        "id": "p_note15proplus",
+        "name": "Xiaomi Redmi Note 15 Pro Plus",
+        "price": 805000,
+        "qty": 1
+      }
+    ],
+    "total": 805000,
+    "currency": "Pesos",
+    "currencySymbol": "$",
+    "storeName": "Noovik"
+  },
+  {
+    "id": "ORDMXHZYAOR",
     "createdAt": "2026-12-10T20:39:19.619Z",
     "status": "new",
     "paymentMethod": "social",
