@@ -222,13 +222,13 @@ SK.contactUrl = function (channel, message) {
   }
 };
 
-SK.buildOrderMessage = function () {
+SK.buildOrderMessage = function (paymentMethod) {
   const cart = SK.getCart();
   const base = SK.config.contact?.orderMessage || 'Hi! I want to place an order.';
   const lines = cart.map(i => `• ${i.name} x${i.qty} = ${SK.price(i.price * i.qty)}`).join('\n');
   const total = SK.cartTotal();
   const orderId = SK._getOrderId();
-  return `${base}\n\n*N° Orden #${orderId}*\n${lines}\n\n*Total: ${SK.price(total)}*\n*Pago: Contra entrega*`;
+  return `${base}\n\n*N° Orden #${orderId}*\n${lines}\n\n*Total: ${SK.price(total)}*\n*Pago: ${paymentMethod || 'Contra entrega'}*`;
 };
 
 SK._getOrderId = function () {

@@ -68,18 +68,14 @@
   },
   "payments": {
     "methods": {
-      "cod": true,
-      "social": true,
-      "stripe": false,
-      "paypal": false,
-      "razorpay": false
+      "debit_card": true,
+      "bank_transfer": true,
+      "mercadopago": true
     },
     "order": [
-      "cod",
-      "social",
-      "stripe",
-      "paypal",
-      "razorpay"
+      "debit_card",
+      "bank_transfer",
+      "mercadopago"
     ],
     "stripe": {
       "publishableKey": "",

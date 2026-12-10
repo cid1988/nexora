@@ -19,6 +19,9 @@ Object.assign(SK.ICONS || (SK.ICONS = {}), {
 
 // ── PAYMENT METHOD METADATA ───────────────────────────────────
 SK.PAYMENT_META = {
+  debit_card:    { label: 'Tarjeta de débito',      desc: 'Coordiná el pago por WhatsApp',              icon: 'card',  bg: '#635bff' },
+  bank_transfer: { label: 'Transferencia bancaria', desc: 'Recibí los datos para transferir por WhatsApp', icon: 'card',  bg: '#0c7c59' },
+  mercadopago:   { label: 'Mercado Pago',           desc: 'Coordiná el pago por WhatsApp',              icon: 'card',  bg: '#009ee3' },
   cod:      { label: 'Pago contra entrega', desc: 'Paga cuando llegue tu pedido',        icon: 'truck',  bg: '#22c55e' },
   social:   { label: 'Realiza tu pedido por chat',   desc: 'Envía tu pedido a través de WhatsApp/etc.', icon: 'chat',   bg: '#6366f1' },
   stripe:   { label: 'Pago con tarjeta',     desc: 'Paga de forma segura con tarjeta (Stripe)',      icon: 'card',   bg: '#635bff' },
@@ -29,8 +32,15 @@ SK.PAYMENT_META = {
 // Returns the ordered list of payment method keys that are enabled in config.json
 SK.getEnabledPaymentMethods = function () {
   const p = SK.config.payments || {};
-  const methods = p.methods || { cod: true };
-  const order = (p.order && p.order.length) ? p.order : Object.keys(SK.PAYMENT_META);
+  // Also works when checkout.html is opened directly with file://, where
+  // browsers block fetching config.json and the configured values are absent.
+  const methods = p.methods || {
+    debit_card: true,
+    bank_transfer: true,
+    mercadopago: true,
+  };
+  const defaultOrder = ['debit_card', 'bank_transfer', 'mercadopago'];
+  const order = (p.order && p.order.length) ? p.order : defaultOrder;
   return order.filter(k => methods[k]);
 };
 
@@ -116,7 +126,7 @@ SK.buildOrderObject = function (method) {
     createdAt: new Date().toISOString(),
     status: 'new',
     paymentMethod: method,
-    paymentStatus: method === 'cod' ? 'cod' : (method === 'social' ? 'pending' : 'pending'),
+    paymentStatus: method === 'cod' ? 'cod' : 'pending',
     customer: shipping,
     items: cart.map(i => ({ id: i.id, name: i.name, price: i.price, qty: i.qty })),
     total: SK.cartTotal(),
@@ -203,19 +213,22 @@ SK.placeOrder = async function (homeFile, btnEl) {
       return;
     }
 
-    if (method === 'social') {
+    if (['debit_card', 'bank_transfer', 'mercadopago'].includes(method)) {
       await SK.saveOrder(order);
       const c = SK.config.contact || {};
       const channels = c.channels || {};
-      const checkoutChannels = c.checkoutChannels?.length ? c.checkoutChannels : Object.keys(channels).filter(k => channels[k]);
-      const firstChannel = checkoutChannels.find(ch => channels[ch]) || c.primaryChannel;
-      const msg = SK.buildOrderMessage() + `\n\nNombre: ${shipping.name}\nTelefono: ${shipping.phone}\nDirección: ${[
+      const paymentLabel = SK.PAYMENT_META[method]?.label || method;
+      const msg = SK.buildOrderMessage(paymentLabel) + `\n\nNombre: ${shipping.name}\nTelefono: ${shipping.phone}\nDirección: ${[
         shipping.address1, shipping.address2, shipping.city, shipping.state, shipping.zip,
         // shipping.country,
       ].filter(Boolean).join(', ')}`;
-      const url = SK.contactUrl(firstChannel, msg);
-      if (url) window.open(url, '_blank');
-      SK.goToCongrats(order.id, homeFile, { method: 'social' });
+      const url = SK.contactUrl('whatsapp', msg);
+      if (!url) {
+        SK.toast('WhatsApp no está configurado para recibir pedidos.', 'error');
+        return;
+      }
+      SK.clearCart();
+      window.location.assign(url);
       return;
     }
 
@@ -310,7 +323,12 @@ SK.renderPlaceOrderArea = function (containerId, homeFile) {
       el.innerHTML = `<div id="skPayPalArea"></div>`;
       SK.renderPayPalButton('skPayPalArea', homeFile);
     } else {
-      const labels = { cod: 'Realizar pedido — Pago contra entrega', social: 'Enviar pedido por chat', stripe: 'Continuar al pago con tarjeta', razorpay: 'Pagar ahora' };
+      const labels = {
+        debit_card: 'Enviar pedido por WhatsApp',
+        bank_transfer: 'Enviar pedido por WhatsApp',
+        mercadopago: 'Enviar pedido por WhatsApp',
+        cod: 'Realizar pedido — Pago contra entrega', social: 'Enviar pedido por chat', stripe: 'Continuar al pago con tarjeta', razorpay: 'Pagar ahora'
+      };
       el.innerHTML = `<button type="button" class="skx-place-btn" onclick="SK.placeOrder('${homeFile}', this)">${labels[method] || 'Place Order'}</button>`;
     }
   };
