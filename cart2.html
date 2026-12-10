@@ -101,12 +101,12 @@
     wrap.innerHTML = `<div class="vlx-layout">
       <div>${cart.map(lineHTML).join('')}</div>
       <div class="vlx-summary">
-        <h2>Order Summary</h2>
+        <h2>Resumen del pedido</h2>
         <div class="vlx-srow"><span>Subtotal</span><span>${SK.price(total)}</span></div>
-        <div class="vlx-srow"><span>Shipping</span><span>${total >= 75 ? 'Gratis' : 'Se calcula al finalizar la compra'}</span></div>
+        // <div class="vlx-srow"><span>Envío</span><span>${total >= 75 ? 'Gratis' : 'Se calcula al finalizar la compra'}</span></div>
         <div class="vlx-srow total"><span>Total</span><span>${SK.price(total)}</span></div>
-        <button class="vlx-checkoutbtn" onclick="location.href='./checkout2.html'">Proceed to Checkout</button>
-        <div class="vlx-note">Impuestos calculados al finalizar la compra. Pago contra entrega disponible..</div>
+        <button class="vlx-checkoutbtn" onclick="location.href='./checkout2.html'">Proceder al Checkout</button>
+        <div class="vlx-note">La entrega se acuerda por whatsapp con el vendedor. Pago contra entrega disponible.</div>
       </div>
     </div>`;
   }
