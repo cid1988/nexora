@@ -76,11 +76,11 @@
 <body>
 <!-- <div class="vlx-utility">Free shipping on orders over $75 — New drops every Friday</div> -->
 <nav class="vlx-nav">
-  <a href="./index2.html" class="vlx-logo" id="navLogoWrap" data-store-name>VELOCITY</a>
+  <a href="./index.html" class="vlx-logo" id="navLogoWrap" data-store-name>VELOCITY</a>
   <a href="./cart.html" class="vlx-iconbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span data-cart-count style="display:none">0</span></a>
 </nav>
 
-<div class="vlx-crumbs"><a href="./index2.html">Home</a> / <a href="./index2.html#shop">Shop</a> / <span id="crumbName">Product</span></div>
+<div class="vlx-crumbs"><a href="./index.html">Home</a> / <a href="./index.html#shop">Shop</a> / <span id="crumbName">Product</span></div>
 
 <div class="vlx-pwrap">
   <div class="vlx-gallery">
@@ -169,7 +169,7 @@
     const others = SK.products.filter(p => p.id !== currentProduct.id && p.category === currentProduct.category).slice(0,4);
     const list = others.length ? others : SK.products.filter(p => p.id !== currentProduct.id).slice(0,4);
     document.getElementById('relGrid').innerHTML = list.map(p => `
-      <div class="vlx-card" onclick="location.href='./product2.html?id=${p.id}'">
+      <div class="vlx-card" onclick="location.href='./product.html?id=${p.id}'">
         <div class="vlx-cardimg"><img src="${SK.getProductImages(p)[0]}" alt="${p.name}"></div>
         <div class="vlx-cardbody">
           <div class="vlx-cardname">${p.name}</div>
@@ -181,10 +181,10 @@
   async function main(){
     await SK.init();
     document.getElementById('yr').textContent = new Date().getFullYear();
-    if (!productId) { window.location.href = './index2.html'; return; }
+    if (!productId) { window.location.href = './index.html'; return; }
     await SK.loadProducts();
     currentProduct = SK.products.find(p => p.id === productId);
-    if (!currentProduct) { window.location.href = './index2.html'; return; }
+    if (!currentProduct) { window.location.href = './index.html'; return; }
     SK.addRecentlyViewed(productId);
     renderProduct();
     renderRelated();
