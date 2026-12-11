@@ -1,20 +1,5 @@
 [
   {
-    "id": "p_1797010746196",
-    "name": "Test 2",
-    "images": [],
-    "image": "",
-    "price": 199,
-    "oldPrice": null,
-    "category": "",
-    "badge": "",
-    "stock": "in_stock",
-    "description": "Descripción testeando cósas",
-    "specs": {},
-    "featured": false,
-    "createdAt": "2026-12-11T17:39:06.196Z"
-  },
-  {
     "id": "p_1797010695444",
     "name": "test 1",
     "images": [],
