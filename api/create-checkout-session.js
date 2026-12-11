@@ -1,4 +1,4 @@
-// Nexora — Stripe Checkout Session creator
+// Noovik — Stripe Checkout Session creator
 //
 // Why this file exists: Stripe does NOT allow creating a Checkout Session
 // with a dynamic cart amount from client-side JS alone — it requires a

@@ -1,6 +1,6 @@
 # 🚀 Vercel Deployment Guide
 
-Deploy Nexora on **Vercel** for a free website with a **private GitHub repo** — so your API keys, GitHub token, and admin password stay hidden from everyone.
+Deploy Noovik on **Vercel** for a free website with a **private GitHub repo** — so your API keys, GitHub token, and admin password stay hidden from everyone.
 
 > ✅ `vercel.json` is already included in this template. You do not need to add or change any files.
 
@@ -23,7 +23,7 @@ Deploy Nexora on **Vercel** for a free website with a **private GitHub repo** �
 
 ### Step 1 — Use the template (not Fork)
 
-Click **"Use this template"** on the Nexora repo → create your own repo.
+Click **"Use this template"** on the Noovik repo → create your own repo.
 
 ⚠️ Don't use GitHub's **"Fork"** button. A fork stays tied to the original repo's network, and GitHub won't let you flip a fork to private on its own — you'd need to detach it first, which is a hassle. **"Use this template"** instead creates a brand-new, fully independent repo that you can set to private immediately, which is the whole point of this guide.
 

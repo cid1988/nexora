@@ -1,5 +1,5 @@
 /* ============================================================
-   Nexora — payments.js  (shared across all checkout pages)
+   Noovik — payments.js  (shared across all checkout pages)
    Handles: shipping form, payment method selection, order
    creation + GitHub persistence, and dispatch to each payment
    processor (COD, Social/Chat, Stripe, PayPal, Razorpay).

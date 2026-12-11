@@ -1,6 +1,6 @@
 const crypto = require('crypto');
 
-const cookieName = 'nexora_admin';
+const cookieName = 'noovik_admin';
 const secret = () => process.env.ADMIN_SESSION_SECRET || process.env.GITHUB_TOKEN || process.env.githubToken;
 const sign = (value) => crypto.createHmac('sha256', secret()).update(value).digest('hex');
 const same = (a, b) => {
@@ -25,7 +25,7 @@ module.exports = (req, res) => {
 };
 
 module.exports.isAdmin = (req) => {
-  const match = (req.headers.cookie || '').match(/(?:^|;\s*)nexora_admin=([^;]+)/);
+  const match = (req.headers.cookie || '').match(/(?:^|;\s*)noovik_admin=([^;]+)/);
   if (!match || !secret()) return false;
   const [value, signature] = match[1].split('.');
   if (!value || !signature || !same(signature, sign(value))) return false;

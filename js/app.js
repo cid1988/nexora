@@ -1,5 +1,5 @@
 /* ============================================================
-   Nexora — app.js  (shared across all pages)
+   Noovik — app.js  (shared across all pages)
    ============================================================ */
 
 window.SK = window.SK || {};

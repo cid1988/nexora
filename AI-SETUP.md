@@ -7,7 +7,7 @@ No coding needed. Paste this prompt into Claude, ChatGPT, or any AI to fully cus
 ## The Master Prompt (copy → paste into your AI)
 
 ```
-I have an open-source e-commerce store called Nexora.
+I have an open-source e-commerce store called Noovik.
 
 Here is my current config.json:
 [PASTE YOUR ENTIRE config.json HERE]
