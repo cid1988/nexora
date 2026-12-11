@@ -1,5 +1,35 @@
 [
   {
+    "id": "ORDMXJET9DH",
+    "createdAt": "2026-12-11T19:59:40.556Z",
+    "status": "new",
+    "paymentMethod": "debit_card",
+    "paymentStatus": "pending",
+    "customer": {
+      "name": "Thhhh",
+      "phone": "+541123870994",
+      "email": "perellopablo1988@gmail.com",
+      "address1": "Sta Fe 913",
+      "address2": "",
+      "city": "Morón",
+      "state": "Buenos Aires",
+      "zip": "B1708",
+      "notes": "Hhh"
+    },
+    "items": [
+      {
+        "id": "p_1797001466113",
+        "name": "Xiaomi Redmi Note 17 Pro Max 5G",
+        "price": 1100000,
+        "qty": 2
+      }
+    ],
+    "total": 2200000,
+    "currency": "Pesos",
+    "currencySymbol": "$",
+    "storeName": "Noovik Store"
+  },
+  {
     "id": "ORDMXJCN80K",
     "createdAt": "2026-12-11T18:59:28.734Z",
     "status": "new",
