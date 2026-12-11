@@ -2,7 +2,7 @@
   {
     "id": "ORDMXJ4AJ9H",
     "createdAt": "2026-12-11T15:05:09.321Z",
-    "status": "in_process",
+    "status": "done",
     "paymentMethod": "mercadopago",
     "paymentStatus": "pending",
     "customer": {
