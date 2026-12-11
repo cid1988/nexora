@@ -1,5 +1,41 @@
 [
   {
+    "id": "ORDMXJCN80K",
+    "createdAt": "2026-12-11T18:59:28.734Z",
+    "status": "new",
+    "paymentMethod": "debit_card",
+    "paymentStatus": "pending",
+    "customer": {
+      "name": "fatiga",
+      "phone": "5252525252",
+      "email": "fatiga@gmail.com",
+      "address1": "fatiga 2356",
+      "address2": "",
+      "city": "fatiga as",
+      "state": "fatiga",
+      "zip": "1437",
+      "notes": "entregar la cola al dueño"
+    },
+    "items": [
+      {
+        "id": "p_1797013499641",
+        "name": "POCO F9 Ultra",
+        "price": 2150000,
+        "qty": 1
+      },
+      {
+        "id": "p_1797012687701",
+        "name": "Motorola G86 512GB/12GB RAM",
+        "price": 750000,
+        "qty": 1
+      }
+    ],
+    "total": 2900000,
+    "currency": "Pesos",
+    "currencySymbol": "$",
+    "storeName": "Noovik Store"
+  },
+  {
     "id": "ORDMXJBGBQN",
     "createdAt": "2026-12-11T18:25:45.656Z",
     "status": "new",
