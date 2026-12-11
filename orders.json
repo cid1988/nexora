@@ -1,6 +1,29 @@
 [
   {
     "id": "ORDMXJCN80K",
+    "createdAt": "2026-12-11T19:00:28.068Z",
+    "status": "new",
+    "paymentMethod": "bank_transfer",
+    "paymentStatus": "pending",
+    "customer": {
+      "name": "fatiga",
+      "phone": "5252525252",
+      "email": "fatiga@gmail.com",
+      "address1": "fatiga 2356",
+      "address2": "",
+      "city": "fatiga as",
+      "state": "fatiga",
+      "zip": "1437",
+      "notes": "entregar la cola al dueño"
+    },
+    "items": [],
+    "total": 0,
+    "currency": "Pesos",
+    "currencySymbol": "$",
+    "storeName": "Noovik Store"
+  },
+  {
+    "id": "ORDMXJCN80K",
     "createdAt": "2026-12-11T18:59:28.734Z",
     "status": "new",
     "paymentMethod": "debit_card",
