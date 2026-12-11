@@ -1,5 +1,41 @@
 [
   {
+    "id": "ORDMXJBGBQN",
+    "createdAt": "2026-12-11T18:25:45.656Z",
+    "status": "new",
+    "paymentMethod": "debit_card",
+    "paymentStatus": "pending",
+    "customer": {
+      "name": "Pablo Perello",
+      "phone": "+541123870994",
+      "email": "perellopablo1988@gmail.com",
+      "address1": "Sta Fe 913",
+      "address2": "",
+      "city": "Morón",
+      "state": "Buenos Aires",
+      "zip": "B1708",
+      "notes": "no funciona el timbre, te come el perro"
+    },
+    "items": [
+      {
+        "id": "p_1797000710099",
+        "name": "Xiaomi Redmi Note 15 5G",
+        "price": 850,
+        "qty": 1
+      },
+      {
+        "id": "p_1797013499641",
+        "name": "POCO F9 Ultra",
+        "price": 2150000,
+        "qty": 1
+      }
+    ],
+    "total": 2150850,
+    "currency": "Pesos",
+    "currencySymbol": "$",
+    "storeName": "Noovik Store"
+  },
+  {
     "id": "ORDMXHZYAOR",
     "createdAt": "2026-12-10T20:39:19.619Z",
     "status": "new",
