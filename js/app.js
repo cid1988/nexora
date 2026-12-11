@@ -160,7 +160,8 @@ SK._updateCartBadge = function () {
 // ── FORMAT ─────────────────────────────────────────────────
 SK.price = function (amount) {
   const sym = SK.config.store?.currencySymbol || '$';
-  return sym + parseFloat(amount).toFixed(2);
+  const value = Math.round(Number(amount) || 0);
+  return sym + new Intl.NumberFormat('es-AR', { maximumFractionDigits: 0 }).format(value);
 };
 
 SK.stockLabel = function (s) {

@@ -188,8 +188,8 @@
         <h2 id="formTitle">Agregar Nuevo equipo</h2>
         <div class="form-grid">
           <div class="form-group"><label>Nombre de Equipo *</label><input class="form-input" id="pName" placeholder="Ej. iPhone 15 Pro Max" /></div>
-          <div class="form-group"><label>Precio *</label><input class="form-input" id="pPrice" type="number" placeholder="29.99" /></div>
-          <div class="form-group"><label>Precio Original (Para descuento)</label><input class="form-input" id="pOldPrice" type="number" placeholder="39.99" /></div>
+          <div class="form-group"><label>Precio *</label><input class="form-input" id="pPrice" type="text" inputmode="numeric" placeholder="29.999" /></div>
+          <div class="form-group"><label>Precio Original (Para descuento)</label><input class="form-input" id="pOldPrice" type="text" inputmode="numeric" placeholder="39.999" /></div>
           <div class="form-group"><label>Categoria</label><input class="form-input" id="pCat" placeholder="Celulares" list="catList" /><datalist id="catList"></datalist></div>
           <div class="form-group"><label>Badge</label><input class="form-input" id="pBadge" placeholder="NUEVO / OFERTA / -20%" /></div>
           <div class="form-group">
@@ -344,6 +344,26 @@
     return new TextDecoder('utf-8').decode(bytes);
   }
 
+  function parsePrice(value) {
+    const digits = String(value || '').replace(/\D/g, '');
+    return digits ? Number(digits) : NaN;
+  }
+
+  function formatPrice(value, withSymbol = false) {
+    const amount = Math.round(Number(value) || 0);
+    const formatted = new Intl.NumberFormat('es-AR', { maximumFractionDigits: 0 }).format(amount);
+    return withSymbol ? `${CONFIG?.store?.currencySymbol || '$'}${formatted}` : formatted;
+  }
+
+  function formatPriceInput(input) {
+    const amount = parsePrice(input.value);
+    input.value = Number.isNaN(amount) ? '' : formatPrice(amount);
+  }
+
+  ['pPrice', 'pOldPrice'].forEach(id => {
+    document.getElementById(id).addEventListener('input', event => formatPriceInput(event.target));
+  });
+
   // ── AUTH ────────────────────────────────────────────────────────────
   // ── PASSWORD ENCODING (4-step chain) ────────────────────────────────
   // Step 1: reverse  Step 2: XOR each char with (index+13)
@@ -443,7 +463,7 @@
     const total = PRODUCTS.reduce((s,p) => s + p.price, 0);
     document.getElementById('statP').textContent = PRODUCTS.length;
     document.getElementById('statC').textContent = cats.size;
-    document.getElementById('statV').textContent = sym + total.toFixed(0);
+    document.getElementById('statV').textContent = formatPrice(total, true);
     document.getElementById('pCount').textContent = `(${PRODUCTS.length})`;
   }
 
@@ -484,7 +504,7 @@
         <td><div class="tbl-imgs">${imgs.slice(0,3).map(img=>`<img class="tbl-img" src="${img}" onerror="this.src='https://placehold.co/44x44/1a1a26/555570?text=?'" />`).join('')}${imgs.length>3?`<div style="width:44px;height:44px;background:var(--bg3);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--text3)">+${imgs.length-3}</div>`:''}</div></td>
         <td><div class="tbl-name">${p.name}</div>${p.badge?`<span style="font-size:10px;color:var(--accent);font-weight:700">${p.badge}</span>`:''}</td>
         <td style="color:var(--text2)">${p.category||'—'}</td>
-        <td><strong>${sym}${p.price}</strong>${p.oldPrice?`<span style="color:var(--text3);text-decoration:line-through;font-size:11px;display:block">${sym}${p.oldPrice}</span>`:''}</td>
+        <td><strong>${formatPrice(p.price, true)}</strong>${p.oldPrice?`<span style="color:var(--text3);text-decoration:line-through;font-size:11px;display:block">${formatPrice(p.oldPrice, true)}</span>`:''}</td>
         <td style="font-size:12px">${stockMap[p.stock||'in_stock']||'In Stock'}</td>
         <td><button class="edit-btn" onclick="editProduct('${p.id}')">Edit</button><button class="del-btn" onclick="deleteProduct('${p.id}')">Delete</button></td>
       </tr>`;
@@ -545,8 +565,8 @@
     if (!p) return;
     editingId = id;
     document.getElementById('pName').value = p.name || '';
-    document.getElementById('pPrice').value = p.price ?? '';
-    document.getElementById('pOldPrice').value = p.oldPrice ?? '';
+    document.getElementById('pPrice').value = p.price == null ? '' : formatPrice(p.price);
+    document.getElementById('pOldPrice').value = p.oldPrice == null ? '' : formatPrice(p.oldPrice);
     document.getElementById('pCat').value = p.category || '';
     document.getElementById('pBadge').value = p.badge || '';
     document.getElementById('pStock').value = p.stock || 'in_stock';
@@ -575,7 +595,7 @@
 
   async function saveProduct() {
     const name = document.getElementById('pName').value.trim();
-    const price = parseFloat(document.getElementById('pPrice').value);
+    const price = parsePrice(document.getElementById('pPrice').value);
     if (!name) { toast('Product name is required', 'error'); return; }
     if (isNaN(price)) { toast('Valid price is required', 'error'); return; }
 
@@ -599,7 +619,7 @@
         images: images.length ? images : [],
         image: images[0] || '',
         price,
-        oldPrice: parseFloat(document.getElementById('pOldPrice').value) || null,
+        oldPrice: parsePrice(document.getElementById('pOldPrice').value) || null,
         category: document.getElementById('pCat').value.trim(),
         badge: document.getElementById('pBadge').value.trim(),
         stock: document.getElementById('pStock').value,
@@ -799,8 +819,8 @@
       <div class="ord-detail-row"><span>Payment</span><span>${PAY_METHOD_LABEL[o.paymentMethod] || o.paymentMethod} (${o.paymentStatus || '—'})</span></div>
 
       <div style="margin:16px 0 10px;font-size:12px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:1px">Items</div>
-      ${(o.items || []).map(i => `<div class="ord-item-line"><span>${i.name} &times;${i.qty}</span><span>${sym}${(i.price * i.qty).toFixed(2)}</span></div>`).join('')}
-      <div class="ord-detail-row" style="font-weight:700;margin-top:6px"><span>Total</span><span>${sym}${(o.total || 0).toFixed(2)}</span></div>
+      ${(o.items || []).map(i => `<div class="ord-item-line"><span>${i.name} &times;${i.qty}</span><span>${formatPrice(i.price * i.qty, true)}</span></div>`).join('')}
+      <div class="ord-detail-row" style="font-weight:700;margin-top:6px"><span>Total</span><span>${formatPrice(o.total || 0, true)}</span></div>
 
       <div class="ord-contact-row">
         ${waUrl ? `<a class="ord-contact-btn" style="background:#25D366" href="${waUrl}" target="_blank">WhatsApp</a>` : ''}
