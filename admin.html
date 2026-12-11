@@ -727,8 +727,11 @@
   }
 
   const ORD_FILTERS = [
-    { key: 'all', label: 'All' }, { key: 'new', label: 'New' },
-    { key: 'in_process', label: 'In Process' }, { key: 'done', label: 'Done' }, { key: 'blocked', label: 'Blocked' },
+    { key: 'all', label: 'Todos' },
+    { key: 'new', label: 'Nuevo' },
+    { key: 'in_process', label: 'En Proceso' },
+    { key: 'done', label: 'Done' },
+    { key: 'blocked', label: 'Bloqueado' },
   ];
   function renderOrderPills() {
     document.getElementById('ordFilterPills').innerHTML = ORD_FILTERS.map(f =>
