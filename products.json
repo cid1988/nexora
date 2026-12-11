@@ -1,120 +1,20 @@
 [
   {
-    "id": "p_1796841259898",
-    "name": "asddasd",
-    "images": [],
-    "image": "",
-    "price": 100,
-    "oldPrice": 90,
-    "category": "",
-    "badge": "",
-    "stock": "in_stock",
-    "description": "wwqew vqwevqwevqwveq",
-    "specs": {},
-    "featured": false,
-    "createdAt": "2026-12-09T18:34:19.898Z"
-  },
-  {
-    "id": "p_1796838918186",
-    "name": "asdasdasd",
-    "images": [],
-    "image": "",
-    "price": 200,
-    "oldPrice": 180,
-    "category": "",
-    "badge": "",
-    "stock": "in_stock",
-    "description": "asdasdasdasd asd asdas",
-    "specs": {},
-    "featured": false,
-    "createdAt": "2026-12-09T17:55:18.186Z"
-  },
-  {
-    "id": "p_1796836152418",
-    "name": "Google pixel 11",
+    "id": "p_1796999504025",
+    "name": "Iphone",
     "images": [
-      "https://i.ibb.co/XkrN159y/google-pixel-11.webp"
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsiqMzyppDf6xWucs9p-FWJW0-NH2HFFXdvW3EnrFiUQ&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYq9NYo24WFNkHolOleZw4qarb-FeUJ1O5Kjc95CGT0Q&s=10"
     ],
-    "image": "https://i.ibb.co/XkrN159y/google-pixel-11.webp",
-    "price": 1015,
-    "oldPrice": 1009,
-    "category": "Celulares",
-    "badge": "Nuevo",
-    "stock": "in_stock",
-    "description": "Conoce el Google Pixel 11, un smartphone que combina un diseÃÂ±o icÃÂ³nico con la ÃÂºltima evoluciÃÂ³n de la cÃÂ¡mara Pixel. La inteligencia Gemini te ayuda a manejar detalles para que siempre estÃÂ©s presente. Cuenta con la barra de cÃÂ¡mara mÃÂ¡s delgada de su clase, un respaldo satinado suave y protecciÃÂ³n ultradurable contra agua y polvo IP68, diseÃÂ±ado para durar aÃÂ±os. Con una baterÃÂ­a de mÃÂ¡s de 30 horas y carga inalÃÂ¡mbrica mejorada, tu Google Pixel 11 puede cargar un 25% mÃÂ¡s rÃÂ¡pido que antes. AdemÃÂ¡s, ofrece hasta 55% de carga en aproximadamente 30 minutos con carga rÃÂ¡pida por cable. La cÃÂ¡mara Google Pixel evoluciona con un super zoom de 30x y Night Sight para fotos, retratos y panoramas nÃÂ­tidos en condiciones de poca luz. Compatible con dispositivos Android, Bluetooth, Fitbit, Google Pixel Buds, Google Pixel Smart Watch y Google Pixel Tag. Dimensiones: 6.01 x 2.83 x 0.33 pulgadas; Peso: 7.2 onzas.",
-    "specs": {},
-    "featured": false,
-    "createdAt": "2026-12-09T17:09:12.418Z"
-  },
-  {
-    "id": "p_1796829554168",
-    "name": "asdasd",
-    "images": [
-      "https://i.ibb.co/VYqYtKvD/shopping-1.webp"
-    ],
-    "image": "https://i.ibb.co/VYqYtKvD/shopping-1.webp",
-    "price": 222,
-    "oldPrice": 19,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsiqMzyppDf6xWucs9p-FWJW0-NH2HFFXdvW3EnrFiUQ&s=10",
+    "price": 1800000,
+    "oldPrice": null,
     "category": "",
     "badge": "",
     "stock": "in_stock",
-    "description": "",
+    "description": "Pantalla\nPantalla Actua de 160 mm1\nRelación de aspecto 20:9\n\nOLED de 1080x2424 a 422 ppp\n\nPantalla Fluida (60-120 Hz)2\nPanel frontal de vidrio Corning® Gorilla® Glass Victus® 23\nHasta 2000 nits (HDR) y hasta 3000 nits (brillo máximo)4\nRelación de contraste de >2.000.000:1\n\nCompatibilidad con HDR\n\nProfundidad total de 24 bits con 16 millones de colores\n\nDimensiones y peso5\n152,8 mm (altura) x 72 mm (anchura) x 8,6 mm (profundidad)\n\n197 g\n\nBatería y carga\nMás de 30 horas de duración de la batería6\nCapacidad estándar 4985 mAh (mínimo 4840 mAh)7\nCarga rápida (hasta un 55 % en unos 30 minutos) con el cargador USB-C® PPS de 30 W o superior (se vende por separado)8\nCarga inalámbrica Pixelsnap (con certificación Qi2.2) de hasta 25 W9\nMemoria y almacenamiento\n256 GB / 12 GB de RAM10\n512 GB con almacenamiento en zonas independientes para un rendimiento más rápido / 12 GB de RAM11\nProcesador\nGoogle Tensor G6\n\nCoprocesador de seguridad Titan M3\n\nSeguridad\nVPN de Google sin coste económico adicional12\nSeguridad de extremo a extremo diseñada por Google\n\nSeguridad del hardware multicapa: Google Tensor G6 con arranque seguro resistente a ataques cuánticos en el hardware, núcleo de seguridad Tensor, chip de seguridad Titan M3 certificado y Trusty (entorno de ejecución de confianza)\n\nProtección antimalware y antiphishing\n\nProtección contra el spam y las estafas en Teléfono de Google y Mensajes13\nPara obtener más información sobre los datos que recopilan los dispositivos Pixel, visita g.co/pixel/data-collection.\n\nCámara trasera\nResumen de la cámara trasera\n\nSistema de cámara trasera triple avanzada: Gran angular de 48 MP con Enfoque Macro | Ultra gran angular de 13 MP | Teleobjetivo de 10,8 MP y 5 aumentos | Super Zoom de hasta 30 aumentos y calidad óptica de 0,6, 1, 2, 5 y 10 aumentos14\nCámara gran angular\n\nCámara gran angular Quad PD de 48 MP15\nApertura de ƒ/1,70\n\nCampo de visión de 85°16\nTamaño del sensor de imagen de 1/1,56\"\n\n\nCámara ultra gran angular\n\nCámara ultra gran angular de 13 MP17\nApertura de ƒ/2,2\n\nCampo de visión de 120°18\nTamaño del sensor de imagen de 1/3,1\"\n\n\nCámara con teleobjetivo\n\nCámara con teleobjetivo Dual PD de 10,8 MP con estabilización óptica de imagen19\nApertura de ƒ/3,1\n\nCampo de visión de 23°20\nZoom óptico de 5 aumentos\n\nTamaño del sensor de imagen de 1/3,2\"\n\n\nTodas las cámaras traseras\n\nSuper Zoom de hasta 30 aumentos21\nSensor LDAF multizona (enfoque automático por detección láser)\n\nSensor de espectro y parpadeo\n\nEstabilización óptica y electrónica de imagen en gran angular y teleobjetivo\n\nCámara frontal\nCámara para selfies Dual PD de 10,5 MP con enfoque automático22\nApertura de ƒ/2,2\n\nCampo de visión ultra gran angular de 95°23\nFunciones de la cámara\nFunciones de la cámara\n\nCaptura Mágica\n\nEstilos de cámara\n\nSuper Zoom de hasta 30 aumentos24\nAsistente de Cámara25\nInclúyeme\n\nEnfoque Macro\n\nVisión Nocturna\n\nAstrofotografía\n\nModo Retrato\n\nEnfoque Facial\n\nCorrección de Nitidez\n\nLarga Exposición\n\nBarrido de Movimiento\n\nTono Real\n\nPanorámica\n\nMejor Versión Automática\n\nCaras Frecuentes\n\nMejor Toma\n\n\nFunciones de edición\n\nEditar con Pídeselo a Fotos26\nEncuadre Automático\n\nEstilos de cielo\n\nCambiar el tamaño y mover sujetos\n\nDesenfoque de Retrato\n\nBorrador Mágico\n\nMejor Versión\n\nEnfocar Foto\n\nZoom Mejorado\n\nLuz de Retrato\n\nVídeo\nCámara trasera\n\nGrabación de vídeo en 4K a 24/30/60 FPS\n\nGrabación de vídeo en 1080p a 24/30/60 FPS\n\nExposición dual en cámara gran angular\n\nZoom de vídeo digital de hasta 20 aumentos27\nCámara frontal\n\nGrabación de vídeo en 4K a 30/60 FPS\n\n\nFunciones de vídeo\n\nSuite de Creadores\n\nBorrador Mágico para Audio\n\nVídeo con Enfoque Macro\n\nVídeo HDR de 10 bits\n\nRetrato\n\nEfecto Barrido\n\nGrabación de vídeo a cámara lenta a hasta 240 FPS\n\nSecuencia acelerada en 4K con estabilización\n\nSecuencia acelerada de Astrofotografía\n\nSecuencia acelerada de Visión Nocturna\n\nEstabilización Óptica de Imagen para vídeo\n\nEstabilización de Vídeo Mejorada\n\nEstabilización de Vídeo con Efecto Barrido (4K, 1080p)\n\nEstabilización de Vídeo Bloqueada (4K, 1080p)\n\nEstabilización de Vídeo Activa (1080p)\n\nFormatos de vídeo: HEVC (H.265), AVC (H.264), AV1 y VP9\n\n\nAudio\n\nGrabación en estéreo\n\nSonido Mejorado\n\nReducción del Ruido del Viento\n\nZoom de Audio\n\nGemini\nGemini Intelligence\n\nGemini Nano\n\nGemini Live28\nAplicaciones de Gemini29\nFunciones adicionales\nRodea para Buscar30\nTraducción Instantánea31\nAsistencia de Llamadas\n\nMateriales y durabilidad\nPanel frontal de vidrio Corning® Gorilla® Glass Victus® 2 resistente a los arañazos\n\nPanel trasero de vidrio pulido Corning® Gorilla® Glass Victus® 2 con acabado satinado y marco de aluminio de calidad aeroespacial\n\nResistencia al agua y al polvo IP6832\nRevestimiento resistente a huellas dactilares\n\nEl aluminio de la carcasa es 100 % reciclado33\nFabricado con al menos un 33 % de materiales reciclados en relación con el peso del producto\n\nEmbalaje 100 % libre de plásticos34\nLa celda de la batería está fabricada con cobalto 100 % reciclado y litio 100 % reciclado35\nTodos los imanes se han fabricado con elementos de tierras raras 100 % reciclados36\nEl motor háptico está fabricado con tungsteno 100 % reciclado y cobre 100 % reciclado37\nLas placas base principales están fabricadas con cobre y oro 100 % reciclados38\nEstaño 100 % reciclado en la soldadura de varias placas de circuito impreso39\nDe los 12 componentes de plástico, 9 están fabricados con contenido reciclado que se compone de al menos un 30 % de plástico reciclado40\nActualizaciones de seguridad y del sistema operativo\n7 años de actualizaciones del sistema operativo, de seguridad y de Pixel Drops41\nSistema operativo\nLanzado con Android 17",
     "specs": {},
     "featured": false,
-    "createdAt": "2026-12-09T15:19:14.168Z"
-  },
-  {
-    "id": "p_note15proplus",
-    "name": "Xiaomi Redmi Note 15 Pro Plus",
-    "images": [],
-    "image": "",
-    "price": 805000,
-    "oldPrice": null,
-    "category": "Celulares",
-    "badge": "TOP 3",
-    "stock": "in_stock",
-    "description": "Xiaomi Redmi Note 15 Pro Plus. Un equipo ideal para quienes buscan rendimiento, tecnología y una gran experiencia móvil. Configuración de 512 GB de almacenamiento y 12 GB de RAM.",
-    "specs": {
-      "Almacenamiento": "512 GB",
-      "Memoria RAM": "12 GB"
-    },
-    "featured": true,
-    "createdAt": "2026-12-10T00:00:00.000Z"
-  },
-  {
-    "id": "p_pocox8pro",
-    "name": "Xiaomi Poco X8 Pro",
-    "images": [],
-    "image": "",
-    "price": 840000,
-    "oldPrice": null,
-    "category": "Celulares",
-    "badge": "TOP 3",
-    "stock": "in_stock",
-    "description": "Xiaomi Poco X8 Pro. Un smartphone pensado para ofrecer potencia y rendimiento en tu día a día. Configuración de 512 GB de almacenamiento y 12 GB de RAM.",
-    "specs": {
-      "Almacenamiento": "512 GB",
-      "Memoria RAM": "12 GB"
-    },
-    "featured": true,
-    "createdAt": "2026-12-10T00:00:00.000Z"
-  },
-  {
-    "id": "p_xiaomi17tleica",
-    "name": "Xiaomi 17T Leica",
-    "images": [],
-    "image": "",
-    "price": 1080000,
-    "oldPrice": null,
-    "category": "Celulares",
-    "badge": "TOP 3",
-    "stock": "in_stock",
-    "description": "Xiaomi 17T Leica. Un smartphone con identidad premium y una propuesta fotográfica destacada. Configuración de 512 GB de almacenamiento y 12 GB de RAM.",
-    "specs": {
-      "Almacenamiento": "512 GB",
-      "Memoria RAM": "12 GB"
-    },
-    "featured": true,
-    "createdAt": "2026-12-10T00:00:00.000Z"
+    "createdAt": "2026-12-11T14:31:44.025Z"
   }
 ]
