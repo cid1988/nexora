@@ -338,6 +338,12 @@
   let ORDERS = [], ordersSHA = null, ordFilter = 'all';
   let uploadedImageUrls = [];
 
+  function decodeBase64Utf8(base64) {
+    const binary = atob(base64.replace(/\n/g, ''));
+    const bytes = Uint8Array.from(binary, char => char.charCodeAt(0));
+    return new TextDecoder('utf-8').decode(bytes);
+  }
+
   // ── AUTH ────────────────────────────────────────────────────────────
   // ── PASSWORD ENCODING (4-step chain) ────────────────────────────────
   // Step 1: reverse  Step 2: XOR each char with (index+13)
@@ -421,7 +427,7 @@
       if (r.status === 404) { PRODUCTS = []; productsSHA = ''; } else {
         const data = await r.json();
         productsSHA = data.sha;
-        PRODUCTS = JSON.parse(atob(data.content.replace(/\n/g, '')));
+        PRODUCTS = JSON.parse(decodeBase64Utf8(data.content));
       }
     } catch(e) { PRODUCTS = []; }
     renderTable();
@@ -696,7 +702,7 @@
       if (r.status === 404) { ORDERS = []; ordersSHA = null; } else if (r.ok) {
         const data = await r.json();
         ordersSHA = data.sha;
-        ORDERS = JSON.parse(atob(data.content.replace(/\n/g, '')));
+        ORDERS = JSON.parse(decodeBase64Utf8(data.content));
       }
     } catch (e) { ORDERS = []; }
     renderOrdersTable();

@@ -8,6 +8,12 @@ window.SK = window.SK || {};
 SK.config = {};
 SK.products = [];
 
+SK.decodeBase64Utf8 = function (base64) {
+  const binary = atob(base64.replace(/\n/g, ''));
+  const bytes = Uint8Array.from(binary, char => char.charCodeAt(0));
+  return new TextDecoder('utf-8').decode(bytes);
+};
+
 SK.loadConfig = async function () {
   try {
     const r = await fetch('./config.json?' + Date.now());
@@ -97,7 +103,7 @@ SK.loadProducts = async function () {
     const r = await fetch(`/api/store?file=products.json&repo=${encodeURIComponent(api.githubRepo)}`);
     if (!r.ok) { SK.products = []; return []; }
     const data = await r.json();
-    SK.products = JSON.parse(atob(data.content.replace(/\n/g, '')));
+    SK.products = JSON.parse(SK.decodeBase64Utf8(data.content));
   } catch (e) { SK.products = []; }
   return SK.products;
 };
