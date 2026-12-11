@@ -168,9 +168,9 @@
   <div class="main">
     <!-- STATS -->
     <div class="stats">
-      <div class="stat-card"><div class="stat-label">Products</div><div class="stat-val" id="statP">—</div></div>
-      <div class="stat-card"><div class="stat-label">Categories</div><div class="stat-val" id="statC">—</div></div>
-      <div class="stat-card"><div class="stat-label">Total Value</div><div class="stat-val" id="statV">—</div></div>
+      <div class="stat-card"><div class="stat-label">equipos</div><div class="stat-val" id="statP">—</div></div>
+      <div class="stat-card"><div class="stat-label">Categorias</div><div class="stat-val" id="statC">—</div></div>
+      <div class="stat-card"><div class="stat-label">Valor Total</div><div class="stat-val" id="statV">—</div></div>
       <div class="stat-card"><div class="stat-label">Status</div><div class="stat-val" style="color:var(--success);font-size:1.1rem">● Live</div></div>
     </div>
 
@@ -187,20 +187,20 @@
       <div class="card">
         <h2 id="formTitle">Add New Product</h2>
         <div class="form-grid">
-          <div class="form-group"><label>Product Name *</label><input class="form-input" id="pName" placeholder="e.g. iPhone 15 Pro Max" /></div>
-          <div class="form-group"><label>Price *</label><input class="form-input" id="pPrice" type="number" placeholder="29.99" /></div>
-          <div class="form-group"><label>Original Price (for discount)</label><input class="form-input" id="pOldPrice" type="number" placeholder="39.99" /></div>
-          <div class="form-group"><label>Categoria</label><input class="form-input" id="pCat" placeholder="Electronics" list="catList" /><datalist id="catList"></datalist></div>
-          <div class="form-group"><label>Badge</label><input class="form-input" id="pBadge" placeholder="NEW / HOT / -20%" /></div>
+          <div class="form-group"><label>Nombre de Equipo *</label><input class="form-input" id="pName" placeholder="Ej. iPhone 15 Pro Max" /></div>
+          <div class="form-group"><label>Precio *</label><input class="form-input" id="pPrice" type="number" placeholder="29.99" /></div>
+          <div class="form-group"><label>Precio Original (Para descuento)</label><input class="form-input" id="pOldPrice" type="number" placeholder="39.99" /></div>
+          <div class="form-group"><label>Categoria</label><input class="form-input" id="pCat" placeholder="Celulares" list="catList" /><datalist id="catList"></datalist></div>
+          <div class="form-group"><label>Badge</label><input class="form-input" id="pBadge" placeholder="NUEVO / OFERTA / -20%" /></div>
           <div class="form-group">
-            <label>Stock Status</label>
+            <label>estado Stock</label>
             <select class="form-select" id="pStock">
-              <option value="in_stock">In Stock</option>
-              <option value="limited">Limited Stock</option>
-              <option value="out_of_stock">Out of Stock</option>
+              <option value="in_stock">En Stock</option>
+              <option value="limited">Stock Limitado</option>
+              <option value="out_of_stock">Fuera de Stock</option>
             </select>
           </div>
-          <div class="form-group full"><label>Description</label><textarea class="form-textarea" id="pDesc" placeholder="Describe your product…"></textarea></div>
+          <div class="form-group full"><label>Descripción</label><textarea class="form-textarea" id="pDesc" placeholder="Describe tu producto..."></textarea></div>
           <div class="form-group full">
             <label>Especificaciones (formato JSON)</label>
             <input class="form-input" id="pSpecs" placeholder='{"Brand":"Samsung","Color":"Black","Warranty":"1 Year"}' />
@@ -212,7 +212,7 @@
 
           <!-- MULTI-IMAGE UPLOAD -->
           <div class="form-group full">
-            <label>Product Images (up to 6)</label>
+            <label>Imagenes de producto (hasta 6)</label>
             <div class="img-upload-area" id="uploadArea">
               <input type="file" id="imageFiles" accept="image/*" multiple onchange="previewImages(this)" />
               <div style="margin-bottom:6px;color:var(--text3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:24px;height:24px"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
