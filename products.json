@@ -1,5 +1,24 @@
 [
   {
+    "id": "p_1797011885479",
+    "name": "Realme 14 Pro +",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2OfHqO5bs9LaJI79NWj1Agg0k4cQsjkC0KftJPlFLBQ&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVsMkfA5kPZm_re5DXp2D_s9MLrYost6tZCS0XoLdWPZADOlKFVhD9mEQ&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPOHoRzrAgI8F8GhNvvtjKmP5QpN5M_4zAuxu99jybaw&s=10"
+    ],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2OfHqO5bs9LaJI79NWj1Agg0k4cQsjkC0KftJPlFLBQ&s=10",
+    "price": 835000,
+    "oldPrice": null,
+    "category": "",
+    "badge": "",
+    "stock": "in_stock",
+    "description": "Especificaciones principales\n\n• Pantalla: OLED curva de 6,77 pulgadas, resolución Full HD+ (2.800 x 1.272 píxeles), 120 Hz de tasa de refresco, hasta 1.500 nits de brillo pico y 100 % DCI-P3.\n• Procesador y GPU: Qualcomm Snapdragon 7s Gen 3 con GPU Adreno 810.\n• Memoria y almacenamiento: versiones de 8 GB o 12 GB de RAM (con soporte de RAM dinámica) y 256 GB o 512 GB de almacenamiento interno.\n• Cámaras traseras:\n\t• Principal angular de 50 MP (f/1.8, OIS).\n\t• Teleobjetivo periscópico de 50 MP (f/2.65, zoom óptico 3x, OIS).\n\t• Ultra gran angular de 8 MP (f/2.2, 112°).\n• Cámara frontal: 32 MP (f/2.0).\n• Batería y carga: 6.000 mAh con carga rápida SUPERVOOC de 80 W.\n• Sistema operativo: Android 15 con capa Realme UI 6.0.\n• Diseño y resistencia: 165,3 x 77,3 x 8 mm, 194 g, certificación IP68/IP69 contra agua y polvo, y cubierta trasera sensible al frío que cambia de tono por debajo de los 16 °C.\n• Conectividad y extras: 5G (SA/NSA), Wi-Fi 6, Bluetooth 5.2, USB Tipo C, dual nano-SIM, lector de huellas en pantalla, altavoces estéreo y funciones de IA.",
+    "specs": {},
+    "featured": false,
+    "createdAt": "2026-12-11T17:58:05.479Z"
+  },
+  {
     "id": "p_1797001466113",
     "name": "Xiaomi Redmi Note 17 Pro Max 5G",
     "images": [
