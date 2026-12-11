@@ -1,5 +1,24 @@
 [
   {
+    "id": "p_1797013499641",
+    "name": "POCO F9 Ultra",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfcv3TolPpiVJckL6TcgaLfswrPFxBSqDgksLIGGW1KA&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJcC-2U9LS_13bsiWxHPkukie5nR2t371UL9jxGQ7kwA&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcy3SyRss2v4vTN-YXkUmDlEYyoXsgSfS6NczyhaAv6Q&s=10"
+    ],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfcv3TolPpiVJckL6TcgaLfswrPFxBSqDgksLIGGW1KA&s=10",
+    "price": 2150000,
+    "oldPrice": null,
+    "category": "",
+    "badge": "",
+    "stock": "in_stock",
+    "description": "Rendimiento y software\n\n• Procesador: Qualcomm Snapdragon 8 Elite Gen 5 (3 nm, hasta 4,6 GHz) con GPU Adreno y chip gráfico dedicado VisionBoost D8.\n• Memoria y almacenamiento: versiones de 12 GB o 16 GB de RAM y 256 GB, 512 GB o 1 TB de almacenamiento interno (sin ranura microSD).\n• Sistema operativo: Android 16 con capa HyperOS 3.\n\nPantalla\n\n• Panel: AMOLED de 6,9 pulgadas con resolución 2608 × 1200 píxeles y tasa de refresco de hasta 185 Hz.\n• Brillo y extras: brillo pico de hasta 10.000 nits (1 % del área), compatibilidad con HDR10+ y Dolby Vision, y protección Gorilla Glass 7i.\n\nCámaras\n\n• Trasera triple:\n\t• Principal de 200 MP (f/1.68) con estabilización óptica de imagen (OIS).\n\t• Teleobjetivo periscópico de 50 MP (f/3.0) con zoom óptico 5x y OIS.\n\t• Ultra gran angular de 50 MP (f/2.4).\n• Frontal: 32 MP.\n\nBatería, sonido y diseño\n\n• Batería y carga: 8.050 mAh con carga rápida por cable de 100 W, carga inalámbrica de 50 W y carga inalámbrica reversible de 22,5 W.\n• Audio: sistema de sonido con altavoces y subwoofer ajustado por Bose.\n• Resistencia y medidas: certificación IP68 contra agua y polvo, 235 g de peso y 8,7 mm de grosor",
+    "specs": {},
+    "featured": false,
+    "createdAt": "2026-12-11T18:24:59.641Z"
+  },
+  {
     "id": "p_1797012687701",
     "name": "Motorola G86 512GB/12GB RAM",
     "images": [
