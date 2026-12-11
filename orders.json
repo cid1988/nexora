@@ -1,5 +1,41 @@
 [
   {
+    "id": "ORDMXI4LHZH",
+    "createdAt": "2026-12-10T22:25:52.143Z",
+    "status": "new",
+    "paymentMethod": "debit_card",
+    "paymentStatus": "pending",
+    "customer": {
+      "name": "jose mario",
+      "phone": "+541123870994",
+      "email": "perellopablo1988@gmail.com",
+      "address1": "Sta Fe 913",
+      "address2": "",
+      "city": "Morón",
+      "state": "Buenos Aires",
+      "zip": "B1708",
+      "notes": "asd asdd asd"
+    },
+    "items": [
+      {
+        "id": "p_1796836152418",
+        "name": "Google pixel 11",
+        "price": 1015,
+        "qty": 1
+      },
+      {
+        "id": "p_1796829554168",
+        "name": "asdasd",
+        "price": 222,
+        "qty": 2
+      }
+    ],
+    "total": 1459,
+    "currency": "Pesos",
+    "currencySymbol": "$",
+    "storeName": "Noovik Store"
+  },
+  {
     "id": "ORDMXHZYAOR",
     "createdAt": "2026-12-10T20:48:10.089Z",
     "status": "new",
