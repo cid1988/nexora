@@ -1,5 +1,35 @@
 [
   {
+    "id": "ORDMXJF2ZA1",
+    "createdAt": "2026-12-11T20:09:06.519Z",
+    "status": "new",
+    "paymentMethod": "debit_card",
+    "paymentStatus": "pending",
+    "customer": {
+      "name": "Pepito",
+      "phone": "5491122377588",
+      "email": "",
+      "address1": "La poronga 123",
+      "address2": "",
+      "city": "La ciudad de la furia",
+      "state": "Comunista",
+      "zip": "Pt",
+      "notes": "Pagarle al puntero para entrar"
+    },
+    "items": [
+      {
+        "id": "p_1797013499641",
+        "name": "POCO F9 Ultra",
+        "price": 2150000,
+        "qty": 1
+      }
+    ],
+    "total": 2150000,
+    "currency": "Pesos",
+    "currencySymbol": "$",
+    "storeName": "Noovik Store"
+  },
+  {
     "id": "ORDMXJET9DH",
     "createdAt": "2026-12-11T19:59:40.556Z",
     "status": "new",
