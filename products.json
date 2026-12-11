@@ -1,5 +1,23 @@
 [
   {
+    "id": "p_1797012687701",
+    "name": "Motorola G86 512GB/12GB RAM",
+    "images": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_602673-MLA123497402793_122026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_972112-MLA105478826361_012026-F.webp"
+    ],
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_602673-MLA123497402793_122026-F.webp",
+    "price": 750000,
+    "oldPrice": null,
+    "category": "Celulares",
+    "badge": "",
+    "stock": "in_stock",
+    "description": "El Motorola Moto G86 5G está pensado para quienes buscan un smartphone con buen margen para trabajo, estudio y uso diario. Su memoria RAM de 12 GB ayuda a mantener varias tareas abiertas con fluidez, mientras que sus 512 GB de almacenamiento brindan espacio amplio para aplicaciones, fotos, videos y archivos.\n\nLa conectividad 5G aporta una experiencia más ágil en navegación, descargas y uso de servicios en línea cuando hay cobertura disponible. Esto lo convierte en una opción práctica para quienes dependen del celular durante gran parte del día y valoran una respuesta rápida en distintas actividades.\n\nLa función Dual SIM suma flexibilidad para separar líneas personales y laborales o administrar dos números en un mismo equipo. Al ser un modelo liberado, facilita el uso con distintas operadoras según las necesidades de cada persona.\n\nComo parte de la línea G de Motorola, este equipo busca equilibrar rendimiento, capacidad y practicidad en un formato pensado para acompañar rutinas intensas. El modelo XT2527-1 reúne especificaciones útiles para quienes prefieren un teléfono con espacio interno generoso y memoria suficiente para un uso exigente.\n\nTambién es una alternativa adecuada para quienes guardan contenido multimedia con frecuencia y desean reducir la necesidad de borrar archivos con regularidad. La combinación de 512 GB y 12 GB de RAM ofrece una experiencia cómoda para el día a día, con margen para múltiples aplicaciones y contenido personal.\n\nEs un smartphone orientado a personas que valoran conectividad móvil moderna, buena capacidad de almacenamiento y doble línea en un solo dispositivo. Su propuesta se centra en ofrecer funcionalidad práctica y rendimiento equilibrado para uso cotidiano.",
+    "specs": {},
+    "featured": false,
+    "createdAt": "2026-12-11T18:11:27.701Z"
+  },
+  {
     "id": "p_1797011885479",
     "name": "Realme 14 Pro + 512GB / 12GB RAM",
     "images": [
