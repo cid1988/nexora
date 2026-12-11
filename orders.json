@@ -2,7 +2,7 @@
   {
     "id": "ORDMXJ4AJ9H",
     "createdAt": "2026-12-11T15:05:09.321Z",
-    "status": "new",
+    "status": "in_process",
     "paymentMethod": "mercadopago",
     "paymentStatus": "pending",
     "customer": {
@@ -11,7 +11,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "Morón",
+      "city": "MorÃ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "notes": "wfea dsvsd sdvsdff"
@@ -41,7 +41,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "Morón",
+      "city": "MorÃ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "notes": "asdavw weqwqv qw"
@@ -71,7 +71,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "Morón",
+      "city": "MorÃ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "notes": "asd asdd asd"
@@ -107,7 +107,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "Morón",
+      "city": "MorÃ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "notes": "asd awsda qwds"
@@ -143,7 +143,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "Morón",
+      "city": "MorÃ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "notes": "asda asdasca dsasd"
@@ -173,7 +173,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "Morón",
+      "city": "MorÃ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "notes": "no funciona el timbre, enviar al correo"
@@ -203,7 +203,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "MorÃ³n",
+      "city": "MorÃÂ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "notes": ""
@@ -233,7 +233,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "MorÃÂ³n",
+      "city": "MorÃÂÃÂ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "country": "Argentina",
@@ -264,7 +264,7 @@
       "email": "perellopablo1988@gmail.com",
       "address1": "Sta Fe 913",
       "address2": "",
-      "city": "MorÃÂ³n",
+      "city": "MorÃÂÃÂ³n",
       "state": "Buenos Aires",
       "zip": "B1708",
       "country": "Argentina",
