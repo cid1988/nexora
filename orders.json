@@ -124,36 +124,5 @@
     "currency": "Pesos",
     "currencySymbol": "$",
     "storeName": "Noovik"
-  },
-  {
-    "id": "ORDMXGEBYFE",
-    "createdAt": "2026-12-09T17:23:05.986Z",
-    "status": "in_process",
-    "paymentMethod": "social",
-    "paymentStatus": "pending",
-    "customer": {
-      "name": "Pablo Perello",
-      "phone": "+541123870994",
-      "email": "perellopablo1988@gmail.com",
-      "address1": "Sta Fe 913",
-      "address2": "",
-      "city": "MorÃÂÃÂ³n",
-      "state": "Buenos Aires",
-      "zip": "B1708",
-      "country": "Argentina",
-      "notes": ""
-    },
-    "items": [
-      {
-        "id": "p_1796829554168",
-        "name": "asdasd",
-        "price": 222,
-        "qty": 2
-      }
-    ],
-    "total": 444,
-    "currency": "Pesos",
-    "currencySymbol": "$",
-    "storeName": "Noovik"
   }
 ]
